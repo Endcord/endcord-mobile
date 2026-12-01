@@ -33,7 +33,9 @@ export default function ErrorBoundaryScreen(props: {
         <SafeAreaProvider>
             <SafeAreaView style={styles.container}>
                 <View style={{ gap: 4 }}>
-                    <Text variant="display-lg">{Strings.UH_OH}</Text>
+                    {/* Discord 355's display font is wide enough that one word can be wider than a phone: without
+                        shrinking, Android broke "SOMETHING" in two (SOMETHI / NG) over three lines */}
+                    <Text variant="display-lg" numberOfLines={2} adjustsFontSizeToFit={true} minimumFontScale={0.4}>{Strings.UH_OH}</Text>
                     <Text variant="text-md/normal">{t("Part of the screen crashed while drawing. A plugin, Endcord or Discord itself can cause this.")}</Text>
                     <Text variant="text-sm/normal" color="text-muted">{debugInfo.os.name}; {debugInfo.discord.build} ({debugInfo.discord.version}); {debugInfo.bunny.version}</Text>
                 </View>

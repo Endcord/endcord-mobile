@@ -152,8 +152,9 @@ export const initVendettaObject = (): any => {
                 General: common.ReactNative,
                 Alert: commonComponents.LegacyAlert,
                 Button: commonComponents.CompatButton,
-                HelpMessage: (...props: any[]) => <commonComponents.HelpMessage {...props} />,
-                SafeAreaView: (...props: any[]) => <commonComponents.SafeAreaView {...props} />,
+                // (props, not ...props: spreading the argument list gave them { 0: props } and lost the children)
+                HelpMessage: (props: any) => <commonComponents.HelpMessage {...props} />,
+                SafeAreaView: (props: any) => <commonComponents.SafeAreaView {...props} />,
                 Summary: components.Summary,
                 ErrorBoundary: components.ErrorBoundary,
                 Codeblock: components.Codeblock,

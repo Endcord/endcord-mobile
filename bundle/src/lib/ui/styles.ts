@@ -9,7 +9,53 @@ type NamedStyles<T> = { [P in keyof T]: ViewStyle | TextStyle | ImageStyle };
 const Styles = findByPropsLazy("createStyles");
 
 export const { ThemeContext } = lazyDestructure(() => findByProps("ThemeContext"), { hint: "object" });
-export const { TextStyleSheet } = lazyDestructure(() => findByProps("TextStyleSheet")) as unknown as {
+const LEGACY_TEXT = /^text-(xxs|xs|sm|md|lg|xl|xxl)\/(normal|medium|semibold|bold|extrabold)$/;
+const BODY_SIZE: Record<string, string> = { xxs: "xs", xs: "xs", sm: "sm", md: "md", lg: "lg", xl: "lg", xxl: "lg" };
+const BODY_WEIGHT: Record<string, string> = { normal: "normal", medium: "medium", semibold: "semibold", bold: "semibold", extrabold: "semibold" };
+
+/** The style Discord 355 and newer have in place of an old `text-…` one: they renamed them `body-…`, with fewer sizes and weights */
+export function bodyStyleFor(sheet: Record<string, unknown>, key: string): string | undefined {
+    const m = LEGACY_TEXT.exec(key);
+    if (!m) return;
+    const name = `body-${BODY_SIZE[m[1]]}/${BODY_WEIGHT[m[2]]}`;
+    return name in sheet ? name : undefined;
+}
+
+/**
+ * Gives Discord's text style sheet back the old `text-…` names it dropped in 355, as the `body-…` style each became:
+ * Endcord, its plugins and community plugins all read them, and got `undefined` (the Fonts page crashed on it).
+ * Only names the sheet doesn't have are added, so a Discord that still has them is left alone.
+ */
+const withLegacyText = new WeakSet<object>();
+
+export function addLegacyTextStyles(sheet: Record<string, unknown> | undefined) {
+    if (!sheet || typeof sheet !== "object" || withLegacyText.has(sheet)) return;
+    withLegacyText.add(sheet);
+    const sizes = Object.keys(BODY_SIZE), weights = Object.keys(BODY_WEIGHT);
+    for (const size of sizes) for (const weight of weights) {
+        const key = `text-${size}/${weight}`;
+        if (key in sheet) continue;
+        const body = bodyStyleFor(sheet, key);
+        if (!body) continue;
+        try {
+            Object.defineProperty(sheet, key, {
+                configurable: true,
+                enumerable: false,
+                get: () => sheet[body],
+                // A plugin setting an old name gets its own value there, as on a Discord that has it; the body style is left alone
+                set: value => void Object.defineProperty(sheet, key, { value, writable: true, configurable: true, enumerable: true }),
+            });
+        } catch {
+            return; // a sheet that can't take them is left as it is
+        }
+    }
+}
+
+export const { TextStyleSheet } = lazyDestructure(() => {
+    const module = findByProps("TextStyleSheet");
+    addLegacyTextStyles(module?.TextStyleSheet);
+    return module;
+}) as unknown as {
     TextStyleSheet: Record<TextStyles, TextStyle>;
 };
 
