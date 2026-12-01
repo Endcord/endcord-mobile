@@ -11,6 +11,8 @@ import { logger } from "@lib/utils/logger";
 import { FluxDispatcher } from "@metro/common";
 import { ButtonModule } from "@metro/common/components";
 import { patchWhenLoaded } from "@metro/lazy";
+import { findByProps } from "@metro/wrappers";
+import { addLegacyTextStyles } from "@ui/styles";
 import moment from "moment";
 import { cloneElement, isValidElement, ReactNode } from "react";
 import { Platform, StyleSheet, Text } from "react-native";
@@ -52,6 +54,14 @@ function withRoomAboveLabel(node: ReactNode, depth = 0): ReactNode {
 
 export default () => {
     FluxDispatcher.subscribe("I18N_LOAD_SUCCESS", onDispatch);
+
+    // Discord 355 renamed its text styles (text-md/medium is body-md/medium now): the old names are given back, so
+    // Discord's own Text drawing an old variant for Endcord or a plugin finds a style
+    try {
+        addLegacyTextStyles(findByProps("TextStyleSheet")?.TextStyleSheet);
+    } catch (e) {
+        logger.error("Failed to add the old text style names", e);
+    }
 
     // includeFontPadding is Android's; iOS has nothing to fix, and its Button isn't a plain function
     if (Platform.OS !== "android") return;

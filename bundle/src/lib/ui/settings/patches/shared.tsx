@@ -5,13 +5,31 @@ import { RowConfig } from "@ui/settings";
 
 const tabsNavigationRef = findByPropsLazy("getRootNavigationRef");
 
-export const CustomPageRenderer = React.memo(() => {
+/**
+ * Shown when Endcord's page is opened without saying what to draw: Discord 355 can open the route by itself (its
+ * settings search, or the screens it restores), and then there are no params. Endcord's main page is drawn instead.
+ */
+function MainPage() {
+    const [Page, setPage] = React.useState<React.ComponentType | null>(null);
+    React.useEffect(() => {
+        let live = true;
+        import("@core/ui/settings/pages/General").then(m => live && setPage(() => m.default));
+        return () => void (live = false);
+    }, []);
+    return Page ? <Page /> : null;
+}
+
+export const CustomPageRenderer = React.memo((props: any) => {
     const navigation = NavigationNative.useNavigation();
     const route = NavigationNative.useRoute();
 
-    const { render: PageComponent, ...args } = route.params;
+    // Only a page opened with no params at all falls back: a component may be an object (memo, forwardRef), and the
+    // Developer page's crash test opens one without render on purpose
+    const params = route?.params ?? props?.route?.params;
+    const { render, ...args } = params ?? {};
+    const PageComponent = params ? render : MainPage;
 
-    React.useEffect(() => void navigation.setOptions({ ...args }), []);
+    React.useEffect(() => void navigation?.setOptions?.({ ...args }), []);
 
     return <ErrorBoundary><PageComponent /></ErrorBoundary>;
 });

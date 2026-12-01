@@ -3,7 +3,8 @@ import { lazyDestructure, proxyLazy } from "@lib/utils/lazy";
 import { createFilterDefinition } from "@metro/factories";
 import { findExports } from "@metro/finders";
 import { createLazyModule } from "@metro/lazy";
-import { findByDisplayNameLazy, findByNameLazy, findByProps, findByPropsLazy } from "@metro/wrappers";
+import { findByDisplayNameLazy, findByName, findByProps, findByPropsLazy } from "@metro/wrappers";
+import HelpMessageFallback from "@ui/components/HelpMessage";
 
 import * as t from "./types/components";
 
@@ -18,7 +19,11 @@ const findProp = (...props: string[]) => proxyLazy(() => findByProps(...props)[p
 // Discord
 export const LegacyAlert = findByDisplayNameLazy("FluxContainer(Alert)");
 export const CompatButton = findByPropsLazy("Looks", "Colors", "Sizes");
-export const HelpMessage = findByNameLazy("HelpMessage");
+// Discord 355 removed HelpMessage: Endcord's own stands in for it there
+// (looked up once: proxyLazy runs its factory on every use, and on 355 the lookup finds nothing, so each draw would search
+// all of Discord's modules again)
+let helpMessage: any;
+export const HelpMessage = proxyLazy(() => helpMessage ??= findByName("HelpMessage") ?? HelpMessageFallback);
 
 // React Native's included SafeAreaView only adds padding on iOS.
 export const { SafeAreaView, SafeAreaProvider, useSafeAreaInsets } = lazyDestructure(() => findByProps("useSafeAreaInsets"));
