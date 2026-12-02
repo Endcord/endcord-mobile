@@ -11,6 +11,7 @@ import org.bouncycastle.operator.jcajce.JcaContentSignerBuilder
 import org.koin.core.component.KoinComponent
 import org.koin.core.component.inject
 import java.io.File
+import java.io.SyncFailedException
 import java.math.BigInteger
 import java.security.KeyPairGenerator
 import java.security.KeyStore
@@ -67,7 +68,14 @@ object Signer : KoinComponent {
             setKeyEntry("alias", key.privateKey, password, arrayOf<Certificate>(key.publicKey))
             temp.outputStream().use { stream ->
                 store(stream, password)
-                stream.fd.sync()
+                stream.flush()
+                // Some storage can't sync (an emulator's disk, some FUSE mounts) and throws: the key is still written
+                // whole and renamed into place, only less sure to survive a power cut there. Failing would stop the
+                // install for good on that device.
+                try {
+                    stream.fd.sync()
+                } catch (_: SyncFailedException) {
+                }
             }
         }
         if (!temp.renameTo(out)) {
