@@ -59,7 +59,7 @@ function Badge({ text, color }: { text: string; color: string; }) {
     </View>;
 }
 
-/** The NEW and POPULAR badges, and the authors of plugins that have them (Endcord's own don't list any) */
+/** The NEW and POPULAR badges, and the plugin's authors */
 function Authors() {
     const { plugin, result } = useCardContext();
     const styles = usePluginCardStyles();
