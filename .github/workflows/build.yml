@@ -78,6 +78,19 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon :app:testDebugUnitTest
+      - name: Report the failed tests
+        # As annotations, which can be read without signing in, unlike the job's log
+        if: failure()
+        working-directory: android/loader/app/build/test-results/testDebugUnitTest
+        run: |
+          python3 - <<'EOF'
+          import glob, xml.etree.ElementTree as ET
+          for path in glob.glob("*.xml"):
+              for case in ET.parse(path).getroot().iter("testcase"):
+                  for problem in list(case.iter("failure")) + list(case.iter("error")):
+                      detail = (problem.get("message") or problem.text or "").strip().replace("\n", " ")[:900]
+                      print(f"::error title={case.get('classname')}.{case.get('name')} ({case.get('time')}s)::{detail}")
+          EOF
       - name: Build
         working-directory: android/loader
         run: |
