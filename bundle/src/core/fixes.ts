@@ -6,12 +6,13 @@
  * - @pylixonly
  */
 
+import { patchBioParser } from "@core/bioSubtext";
 import { after } from "@lib/api/patcher";
 import { logger } from "@lib/utils/logger";
 import { FluxDispatcher } from "@metro/common";
 import { ButtonModule } from "@metro/common/components";
 import { patchWhenLoaded } from "@metro/lazy";
-import { findByProps } from "@metro/wrappers";
+import { findByProps, findByPropsLazy } from "@metro/wrappers";
 import { addLegacyTextStyles } from "@ui/styles";
 import moment from "moment";
 import { cloneElement, isValidElement, ReactNode } from "react";
@@ -63,9 +64,19 @@ export default () => {
         logger.error("Failed to add the old text style names", e);
     }
 
-    // includeFontPadding is Android's; iOS has nothing to fix, and its Button isn't a plain function
-    if (Platform.OS !== "android") return;
+    const undos: (() => unknown)[] = [];
 
-    // Patched as Discord's button module loads, so the modules that hand its button on take the fixed one
-    return patchWhenLoaded(ButtonModule, module => after("Button", module, (_, ret) => withRoomAboveLabel(ret)));
+    // Subtext in bios, which Discord before 355 (iOS's 344) shows as typed
+    undos.push(patchWhenLoaded(findByPropsLazy("parseBioReact"), module => {
+        const unpatches = ["parseBioReact", "parseBioReactWithCachedAST"].map(name => patchBioParser(module, name));
+        return () => unpatches.forEach(unpatch => unpatch?.());
+    }));
+
+    // includeFontPadding is Android's; iOS has nothing to fix, and its Button isn't a plain function
+    if (Platform.OS === "android") {
+        // Patched as Discord's button module loads, so the modules that hand its button on take the fixed one
+        undos.push(patchWhenLoaded(ButtonModule, module => after("Button", module, (_, ret) => withRoomAboveLabel(ret))));
+    }
+
+    return () => undos.forEach(undo => undo());
 };
