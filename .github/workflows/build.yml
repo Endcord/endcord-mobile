@@ -175,9 +175,108 @@ jobs:
           name: classic-installer
           path: installer/app/build/outputs/apk/release/*.apk
 
+  aliuhook:
+    # The Classic installer patches in Aliuhook, which is only published on Aliucord's maven, and that maven has been
+    # failing (Cloudflare 502) since 2026-11. Built here from the same sources, and the LSPlant fork it links (also only
+    # on that maven), it goes on builds-next in the maven's layout for the installer to fall back to. Pinned to the
+    # commits of Aliuhook 1.1.4 and LSPlant 6.4-aliucord.4, so it's built once and then cached. A failure here only
+    # leaves the mirror out of this build
+    name: Aliuhook (mirror of Aliucord's maven)
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    env:
+      LSPLANT_COMMIT: 5a5d9302652f24fd1b4f00550fe85df1fe791d73
+      ALIUHOOK_COMMIT: 1f9855353a322dd6c3df8aac07be46469f2f81dd
+    steps:
+      - uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        id: cache
+        with:
+          path: aliuhook-maven
+          key: aliuhook-${{ env.ALIUHOOK_COMMIT }}-${{ env.LSPLANT_COMMIT }}-1
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          repository: Aliucord/LSPlant
+          ref: ${{ env.LSPLANT_COMMIT }}
+          path: lsplant
+          submodules: recursive
+          # Its build reads the version from the git tags
+          fetch-depth: 0
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          repository: Aliucord/hook
+          ref: ${{ env.ALIUHOOK_COMMIT }}
+          path: hook
+          submodules: recursive
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          # The NDK and CMake both projects ask for
+          packages: platform-tools ndk;29.0.13599879 cmake;4.0.2
+      - name: Build LSPlant
+        if: steps.cache.outputs.cache-hit != 'true'
+        working-directory: lsplant
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon :lsplant:publishLsplantPublicationToMavenLocal
+      - name: Build Aliuhook
+        if: steps.cache.outputs.cache-hit != 'true'
+        working-directory: hook
+        run: |
+          # The LSPlant build above, from the local maven, which goes before the repositories the project lists
+          cat > "$RUNNER_TEMP/maven-local.gradle" <<'EOF'
+          beforeSettings { settings ->
+              settings.dependencyResolutionManagement.repositories.mavenLocal()
+          }
+          EOF
+          chmod +x gradlew
+          ./gradlew --no-daemon --init-script "$RUNNER_TEMP/maven-local.gradle" :core:publishToMavenLocal
+      - name: Lay out the maven
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          local=~/.m2/repository/com/aliucord/Aliuhook
+          version=$(ls "$local" | grep -E '^[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -1)
+          aar="$local/$version/Aliuhook-$version.aar"
+          # What the installer takes from it (from a variable, as grep -q closing a pipe early fails it under pipefail)
+          listing=$(unzip -l "$aar")
+          grep -q ' classes.dex$' <<<"$listing"
+          for abi in arm64-v8a armeabi-v7a x86 x86_64; do
+            for lib in libaliuhook.so libc++_shared.so liblsplant.so; do
+              grep -q " jni/$abi/$lib\$" <<<"$listing" || { echo "::error::No jni/$abi/$lib in $aar"; exit 1; }
+            done
+          done
+          out=aliuhook-maven/maven/com/aliucord/Aliuhook
+          mkdir -p "$out/$version"
+          cp "$aar" "$out/$version/"
+          cat > "$out/maven-metadata.xml" <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <metadata>
+            <groupId>com.aliucord</groupId>
+            <artifactId>Aliuhook</artifactId>
+            <versioning>
+              <latest>$version</latest>
+              <release>$version</release>
+              <versions>
+                <version>$version</version>
+              </versions>
+            </versioning>
+          </metadata>
+          EOF
+          find aliuhook-maven -type f -exec ls -l {} +
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: aliuhook
+          path: aliuhook-maven
+
   deploy:
     name: Publish to the builds-next branch
-    needs: [bundle, loader, installer, classic-installer]
+    needs: [bundle, loader, installer, classic-installer, aliuhook]
     # Also when run by hand on next, to rebuild it without a new commit (after the signing secrets change, say)
     if: github.ref == 'refs/heads/next' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
@@ -206,6 +305,12 @@ jobs:
         with:
           name: classic-installer
           path: ${{ runner.temp }}/classic-installer
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        # Missing when the Aliuhook job failed, which only leaves the mirror out
+        continue-on-error: true
+        with:
+          name: aliuhook
+          path: ${{ runner.temp }}/aliuhook
       - name: Add the installers
         # Debug-signed until the INSTALLER_KEYSTORE secrets exist; releases come from the Release Installer workflow
         run: |
@@ -244,6 +349,11 @@ jobs:
           git checkout --orphan builds-next
           git rm -rf --quiet .
           cp "$RUNNER_TEMP"/out/* .
+          if [ -d "$RUNNER_TEMP/aliuhook/maven" ]; then
+            cp -r "$RUNNER_TEMP/aliuhook/maven" .
+          else
+            echo "::warning::No Aliuhook build: this builds-next has no maven mirror for the Classic installer"
+          fi
           git add -A
           git commit -m "Build ${{ github.sha }}"
           if [ -n "$ENDCORD_RELEASE_KEY" ]; then
