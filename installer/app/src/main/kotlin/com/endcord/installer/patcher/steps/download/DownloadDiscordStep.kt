@@ -27,6 +27,10 @@ class DownloadDiscordStep : DownloadStep<Int>(), KoinComponent {
 
     override fun getVersion(container: StepRunner) = DISCORD_KT_VERSION
     override fun getRemoteUrl(container: StepRunner) = getDiscordApkUrl(DISCORD_KT_VERSION)
+
+    // The Internet Archive's copy when the Aliucord maven can't be reached. It's checked like the other: the signature
+    // must be Discord's
+    override fun getRemoteUrls(container: StepRunner) = listOf(getRemoteUrl(container), DISCORD_KT_ARCHIVE_URL)
     override fun getStoredFile(container: StepRunner) = paths.cachedDiscordApk(DISCORD_KT_VERSION)
 
     override suspend fun verify(container: StepRunner) {
@@ -83,6 +87,13 @@ class DownloadDiscordStep : DownloadStep<Int>(), KoinComponent {
          * ```
          */
         const val DISCORD_CERTIFICATE_SHA256 = "3c39d23cf9367849a5c699395647fe0e5bfea5a1f1f40d8c717ddc70f8bfa113"
+
+        /**
+         * The same release's universal APK on the Internet Archive.
+         */
+        const val DISCORD_KT_ARCHIVE_URL = "https://archive.org/download/" +
+            "com.discord_126.21_-_stable-126021_minapi21arm64-v8aarmeabiarmeabi-v7amipsmips64/" +
+            "com.discord_126.21_-_Stable-126021_minAPI21%28arm64-v8a%2Carmeabi%2Carmeabi-v7a%2Cmips%2Cmips64%2Cx86%2Cx86_64%29%28nodpi%29_apkmirror.com.apk"
 
         fun getDiscordApkUrl(version: Int) =
             "${BuildConfig.MAVEN_URL}/com/discord/discord/$version/discord-$version.apk"

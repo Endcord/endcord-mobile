@@ -15,7 +15,7 @@ import org.koin.core.component.KoinComponent
 import org.koin.core.component.inject
 
 /**
- * Download a packaged AAR of the latest Aliuhook build from the Aliucord maven.
+ * Download a packaged AAR of the latest Aliuhook build from the Aliucord maven, or its mirror.
  * Provides [ReorganizeDexStep] with the dex through the [IDexProvider] implementation.
  */
 @Stable
@@ -25,8 +25,11 @@ class DownloadAliuhookStep : DownloadStep<SemVer>(), IDexProvider, KoinComponent
 
     override val localizedName = R.string.patch_step_dl_aliuhook
 
-    override fun getRemoteUrl(container: StepRunner) =
-        maven.getAliuhookUrl(getVersion(container))
+    override fun getRemoteUrl(container: StepRunner) = getRemoteUrls(container).first()
+
+    // The mirror when the Aliucord maven can't be reached
+    override fun getRemoteUrls(container: StepRunner) =
+        maven.getAliuhookUrls(getVersion(container))
 
     override fun getVersion(container: StepRunner) =
         container.getStep<FetchInfoStep>().aliuhookVersion

@@ -35,6 +35,12 @@ abstract class DownloadStep<IVersion> : Step(), KoinComponent {
     abstract fun getRemoteUrl(container: StepRunner): String
 
     /**
+     * Every url the file can be downloaded from, in the order to try them: the next is only tried when downloading from
+     * the one before it fails. The download is verified the same way whichever url it came from.
+     */
+    open fun getRemoteUrls(container: StepRunner): List<String> = listOf(getRemoteUrl(container))
+
+    /**
      * Target path to store the download in. If this file already exists at the time
      * of execution, then the cached version is used and the step is marked as skipped.
      */
@@ -59,7 +65,7 @@ abstract class DownloadStep<IVersion> : Step(), KoinComponent {
     override suspend fun execute(container: StepRunner) {
         val version = getVersion(container)
         val file = getStoredFile(container)
-        val url = getRemoteUrl(container)
+        val urls = getRemoteUrls(container)
 
         container.log("Checking if file cached: ${file.absolutePath}")
         if (file.exists()) {
@@ -77,20 +83,28 @@ abstract class DownloadStep<IVersion> : Step(), KoinComponent {
             }
         }
 
-        container.log("Downloading file version: $version at url: $url")
-        var lastLogProgress = 0f
-        val result = downloader.download(url, file) { newProgress ->
-            progress = newProgress ?: -1f
+        var result: IDownloadManager.Result? = null
+        for ((index, url) in urls.withIndex()) {
+            if (index > 0) container.log("Download failed: $result, trying the next url")
 
-            newProgress?.let { newProgress ->
-                if (newProgress > lastLogProgress + 0.1f) {
-                    container.log("Download progress: ${(newProgress * 100.0).toPrecision(0)}% after ${getDuration()}ms")
+            container.log("Downloading file version: $version at url: $url")
+            var lastLogProgress = 0f
+            result = downloader.download(url, file) { newProgress ->
+                progress = newProgress ?: -1f
+
+                newProgress?.let { newProgress ->
+                    if (newProgress > lastLogProgress + 0.1f) {
+                        container.log("Download progress: ${(newProgress * 100.0).toPrecision(0)}% after ${getDuration()}ms")
+                    }
+                    @Suppress("AssignedValueIsNeverRead") // incorrect
+                    lastLogProgress = newProgress
                 }
-                @Suppress("AssignedValueIsNeverRead") // incorrect
-                lastLogProgress = newProgress
             }
+
+            if (result !is IDownloadManager.Result.Error) break
         }
 
+        checkNotNull(result) { "No url to download from" }
         when (result) {
             is IDownloadManager.Result.Cancelled -> {
                 state = StepState.Error
