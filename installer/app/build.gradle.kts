@@ -52,6 +52,9 @@ android {
 
         // Aliuhook and the base Discord APK are published on the Aliucord maven
         buildConfigField("String", "MAVEN_URL", "\"https://maven.aliucord.com/releases\"")
+        // Used when the Aliucord maven can't be reached: next's build publishes Aliuhook, built from the same sources, in
+        // the same layout on builds-next
+        buildConfigField("String", "MAVEN_MIRROR_URL", "\"https://raw.githubusercontent.com/$endcordRepository/builds-next/maven\"")
 
         buildConfigField("Boolean", "RELEASE", isRelease.toString())
         buildConfigField("String", "GIT_BRANCH", "\"$gitCurrentBranch\"")
