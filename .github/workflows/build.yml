@@ -174,6 +174,47 @@ jobs:
         with:
           name: classic-installer
           path: installer/app/build/outputs/apk/release/*.apk
+      - name: Export the dependencies only Aliucord's maven has
+        # Some of the installer's libraries (axml, binary-resources, the libsu fork) are only on Aliucord's maven, which
+        # has been down since 2026-11: this build only found them in the Gradle cache. Everything in that cache that
+        # Maven Central, Google's maven and the Gradle plugin portal don't have goes on builds-next under maven/, in the
+        # maven's layout, for main to keep a copy of
+        continue-on-error: true
+        run: |
+          python3 - <<'EOF'
+          import concurrent.futures, os, pathlib, shutil, urllib.request
+          cache = pathlib.Path.home() / ".gradle/caches/modules-2/files-2.1"
+          out = pathlib.Path(os.environ["RUNNER_TEMP"]) / "installer-deps/maven"
+          repos = ["https://repo.maven.apache.org/maven2", "https://dl.google.com/dl/android/maven2", "https://plugins.gradle.org/m2"]
+          def found(url):
+              try:
+                  urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30)
+                  return True
+              except Exception:
+                  return False
+          modules = [(g, m, v) for g in os.listdir(cache) for m in os.listdir(cache / g) for v in os.listdir(cache / g / m)]
+          def elsewhere(module):
+              g, m, v = module
+              return any(found(f"{r}/{g.replace('.', '/')}/{m}/{v}/{m}-{v}.pom") for r in repos)
+          with concurrent.futures.ThreadPoolExecutor(16) as pool:
+              missing = [mod for mod, there in zip(modules, pool.map(elsewhere, modules)) if not there]
+          listing = []
+          for g, m, v in sorted(missing):
+              dest = out / g.replace(".", "/") / m / v
+              dest.mkdir(parents=True, exist_ok=True)
+              for digest in os.listdir(cache / g / m / v):
+                  for name in os.listdir(cache / g / m / v / digest):
+                      shutil.copy(cache / g / m / v / digest / name, dest / name)
+                      listing.append(f"{g.replace('.', '/')}/{m}/{v}/{name}")
+          (out / "installer-deps.txt").write_text("\n".join(listing) + "\n")
+          print(f"{len(modules)} modules in the cache, {len(missing)} only on Aliucord's maven:")
+          print("\n".join(listing))
+          EOF
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        continue-on-error: true
+        with:
+          name: installer-deps
+          path: ${{ runner.temp }}/installer-deps
 
   aliuhook:
     # The Classic installer patches in Aliuhook, which is only published on Aliucord's maven, and that maven has been
@@ -306,6 +347,11 @@ jobs:
           name: classic-installer
           path: ${{ runner.temp }}/classic-installer
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        continue-on-error: true
+        with:
+          name: installer-deps
+          path: ${{ runner.temp }}/installer-deps
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
         # Missing when the Aliuhook job failed, which only leaves the mirror out
         continue-on-error: true
         with:
@@ -354,6 +400,7 @@ jobs:
           else
             echo "::warning::No Aliuhook build: this builds-next has no maven mirror for the Classic installer"
           fi
+          if [ -d "$RUNNER_TEMP/installer-deps/maven" ]; then cp -r "$RUNNER_TEMP/installer-deps/maven" .; fi
           git add -A
           git commit -m "Build ${{ github.sha }}"
           if [ -n "$ENDCORD_RELEASE_KEY" ]; then
