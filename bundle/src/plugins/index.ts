@@ -12,6 +12,7 @@ import compareNames from "@lib/utils/compareNames";
 import { createElement } from "react";
 
 import { EndcordPlugin, isEndcordPluginRunning, startEndcordPlugin, stopEndcordPlugin } from "./api";
+import { authorsOf } from "./authors";
 import { loaders, manifest, PluginInfo } from "./manifest";
 
 const loaded = new Map<string, EndcordPlugin<any>>();
@@ -60,6 +61,7 @@ export function getEndcordCorePlugins(): Record<string, { default: PluginInstanc
                 main: "",
                 display: {
                     name: info.name,
+                    authors: authorsOf(info.id),
                     get description() {
                         return descriptionOf(info.id);
                     },
