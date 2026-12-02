@@ -1,8 +1,10 @@
 package io.github.revenge.xposed
 
 import java.io.File
+import java.io.FileDescriptor
 import java.io.FileOutputStream
 import java.io.IOException
+import java.io.SyncFailedException
 
 /** One write of a temporary file at a time, as each file has one temporary name beside it */
 private val atomicWriteLock = Any()
@@ -22,7 +24,7 @@ internal fun File.writeBytesAtomically(bytes: ByteArray) = synchronized(atomicWr
         FileOutputStream(tmp).use { out ->
             out.write(bytes)
             out.flush()
-            out.fd.sync()
+            out.fd.syncIfSupported()
         }
         // A rename within a folder replaces the file at once on Android; elsewhere (the tests on Windows) it may need
         // the old one gone first
@@ -36,6 +38,18 @@ internal fun File.writeBytesAtomically(bytes: ByteArray) = synchronized(atomicWr
     }
     // What AtomicFile kept from an older write is no longer this file's
     File(dir, "$name.bak").delete()
+}
+
+/**
+ * Flushes the file to the disk where the storage can. Some can't (an emulator's disk, some FUSE mounts) and throw
+ * SyncFailedException: the file is still written whole and renamed into place, so readers never see half of it; it's only
+ * less sure to survive a power cut there.
+ */
+internal fun FileDescriptor.syncIfSupported() {
+    try {
+        sync()
+    } catch (_: SyncFailedException) {
+    }
 }
 
 /**
