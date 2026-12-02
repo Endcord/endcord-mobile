@@ -1,0 +1,27 @@
+Installation failed
+Share the logs when you ask for help, or clear the cache and try again.
+Successful
+Download APKs
+3.74s
+Expand
+Failed
+Patching
+2.37s
+Collapse
+Successful
+Changing app icon
+1.45s
+Successful
+Patching app manifests
+0.30s
+Failed
+Signing APKs
+0.62s
+Queued
+Injecting Endcord
+Queued
+Installing
+Expand
+Retry
+Go back
+Installer

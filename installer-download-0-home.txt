@@ -1,0 +1,23 @@
+Which Endcord?
+Endcord Classic
+Endcord
+On the current Discord app, with 300+ Endcord plugins
+Endcord
+Latest: 356.11 - Stable
+Install
+Recent changes
+plaiboiewlle
+plaiboiewlle
+•
+9f05d22
+12/2/26
+CI: publish the installer libraries only Aliucord's maven has
+plaiboiewlle
+plaiboiewlle
+•
+e63aec1
+12/2/26
+Draw -# subtext in bios on older Discord, and mirror Aliuhook
+Endcord Installer
+Reload
+Open about

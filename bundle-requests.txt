@@ -1,0 +1,6 @@
+      1 "GET /endcord-release.json?t=29937035 HTTP/1.1" 200
+      3 "GET /endcord-release.json?t=29937038 HTTP/1.1" 200
+      1 "GET /endcord-release.sig?t=29937035 HTTP/1.1" 200
+      3 "GET /endcord-release.sig?t=29937038 HTTP/1.1" 200
+      1 "GET /endcord.min.js HTTP/1.1" 200
+      1 "GET /pinned/endcord-xposed.apk HTTP/1.1" 200
