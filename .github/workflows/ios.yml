@@ -110,9 +110,10 @@ jobs:
     outputs:
       discord-version: ${{ steps.inject.outputs.discord-version }}
     env:
-      # Without one of its own, RainTweak's public release, which is the Discord this was tested with; pinned by hash
-      IPA_URL: ${{ inputs.ipa_url || secrets.DISCORD_IPA_URL || 'https://github.com/ra1ncord/RainTweak/releases/download/v1.2.0/RainTweak.ipa' }}
-      IPA_SHA256: ${{ (inputs.ipa_url || secrets.DISCORD_IPA_URL) && '' || '98225b128f99c0ac0ffe810ddcb781c73f01da4ce56dbf640a52cf84df0d6549' }}
+      # Without one of its own, Distra 0.1.3's public release (Discord 354.0), the newest decrypted Discord published;
+      # pinned by hash. Its tweak is taken out below.
+      IPA_URL: ${{ inputs.ipa_url || secrets.DISCORD_IPA_URL || 'https://github.com/OMetaVR/Distra/releases/download/v0.1.3/Distra.ipa' }}
+      IPA_SHA256: ${{ (inputs.ipa_url || secrets.DISCORD_IPA_URL) && '' || '34a0bc3282952b98a816d18155ee4652e83956cf010227c869e329d6387f5d94' }}
     steps:
       - name: Check for a Discord IPA
         id: source
@@ -145,12 +146,30 @@ jobs:
             echo "$IPA_SHA256  $RUNNER_TEMP/discord.ipa" | shasum -a 256 -c -
           fi
 
-          # Discord alone goes in: a tweak the IPA came with would run next to Endcord
+          # Discord alone goes in: a tweak the IPA came with (RainTweak, Distra) would run next to Endcord. Discord ships
+          # frameworks only, so a loose dylib in Frameworks is a tweak; its loads come out of the app and its extensions
+          # (Distra loads into BroadcastUpload too, by an @executable_path path).
           mkdir "$RUNNER_TEMP/source"
           unzip -q "$RUNNER_TEMP/discord.ipa" -d "$RUNNER_TEMP/source"
-          if [ -f "$RUNNER_TEMP/source/Payload/Discord.app/Frameworks/RainTweak.dylib" ]; then
-            node ios/scripts/remove-dylib.cjs "$RUNNER_TEMP/source/Payload/Discord.app/Discord" "@rpath/RainTweak.dylib"
-            rm "$RUNNER_TEMP/source/Payload/Discord.app/Frameworks/RainTweak.dylib"
+          source_app="$RUNNER_TEMP/source/Payload/Discord.app"
+          removed=""
+          for tweak in "$source_app"/Frameworks/*.dylib; do
+            [ -f "$tweak" ] || continue
+            name=$(basename "$tweak")
+            for binary in "$source_app/Discord" "$source_app"/PlugIns/*.appex/*; do
+              [ -f "$binary" ] || continue
+              case "$(file -b "$binary")" in *Mach-O*) ;; *) continue ;; esac
+              for load in $(otool -L "$binary" | awk 'NR > 1 { print $1 }'); do
+                if [ "$(basename "$load")" = "$name" ]; then
+                  node ios/scripts/remove-dylib.cjs "$binary" "$load"
+                fi
+              done
+            done
+            rm "$tweak"
+            removed="$removed $name"
+          done
+          if [ -n "$removed" ]; then
+            echo "Took out of the IPA:$removed"
             rm "$RUNNER_TEMP/discord.ipa"
             (cd "$RUNNER_TEMP/source" && zip -qry "$RUNNER_TEMP/discord.ipa" Payload)
           fi
@@ -193,10 +212,17 @@ jobs:
           (cd "$RUNNER_TEMP/endcord" && zip -qry "$GITHUB_WORKSPACE/Endcord.ipa" Payload)
           ls -l Endcord.ipa
 
-          if [ -e "$app/Frameworks/RainTweak.dylib" ] || otool -L "$app/Discord" | grep -q RainTweak; then
-            echo "::error::The IPA still has RainTweak in it"
-            exit 1
-          fi
+          for name in $removed; do
+            [ -e "$app/Frameworks/$name" ] && { echo "::error::The IPA still has $name in it"; exit 1; }
+            for binary in "$app/Discord" "$extension/BroadcastUpload"; do
+              [ -f "$binary" ] || continue
+              loads=$(otool -L "$binary")
+              if grep -qF "/$name" <<< "$loads"; then
+                echo "::error::$(basename "$binary") still loads $name"
+                exit 1
+              fi
+            done
+          done
           if ! otool -L "$app/Discord" | grep -q Endcord.dylib; then
             echo "::error::Discord doesn't load Endcord"
             exit 1
