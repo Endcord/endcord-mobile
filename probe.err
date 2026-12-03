@@ -1,0 +1,59 @@
+2026-12-03 13:27:25.042 Discord[74541:193242] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:27:25.565 Discord[74541:193242] [I] <MMKV.mm:160::initialize> version v1.2.16, page size 16384, arch arm64-v8a
+2026-12-03 13:27:25.565 Discord[74541:193242] [I] <MMKV.mm:203::initializeMMKV> root dir: /Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Data/Application/FFE03BC8-06FD-43F9-ADC4-EB7DF9C3824C/Documents/mmkv
+2026-12-03 13:27:25.565 Discord[74541:193242] [I] <MMKV_OSX.mm:116::setIsInBackground> g_isInBackground:1
+2026-12-03 13:27:25.565 Discord[74541:193242] [I] <libMMKV.mm:114::+[MMKV initializeMMKV:logLevel:handler:]> appState:2
+2026-12-03 13:27:25.711 Discord[74541:193481] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:27:25.716 Discord[74541:193481] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:27:25.717 Discord[74541:193481] [Endcord] Discord's bundle has bytecode version 98
+2026-12-03 13:27:25.717 Discord[74541:193481] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W1203 13:27:25.723585 1843785728 ReactInstance.cpp:267] ReactInstance: evaluateJavaScript() with JS bundle
+2026-12-03 13:27:25.743 Discord[74541:193242] [I] <MMKV_OSX.mm:116::setIsInBackground> g_isInBackground:0
+2026-12-03 13:27:25.743 Discord[74541:193242] [I] <libMMKV.mm:288::+[MMKV didBecomeActive]> isInBackground:0
+2026-12-03 13:27:25.747 Discord[74541:193242] Unbalanced calls to begin/end appearance transitions for <UIViewController: 0x10675c1d0>.
+2026-12-03 13:27:25.830 Discord[74541:193416] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:27:25.836 Discord[74541:193416] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:27:25.842 Discord[74541:193416] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:27:25.950 Discord[74541:193416] [Endcord] The saved bundle is the latest release
+2026-12-03 13:27:26.111 Discord[74541:193484] [I] <MemoryFile.mm:97::open> open fd[0x1d], /Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Data/Application/FFE03BC8-06FD-43F9-ADC4-EB7DF9C3824C/Documents/mmkv/mmkv.default
+2026-12-03 13:27:26.111 Discord[74541:193484] [I] <MemoryFile_OSX.mm:35::tryResetFileProtection> protection on [/Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Data/Application/FFE03BC8-06FD-43F9-ADC4-EB7DF9C3824C/Documents/mmkv/mmkv.default] is (null)
+2026-12-03 13:27:26.111 Discord[74541:193484] [I] <MemoryFile.mm:97::open> open fd[0x1f], /Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Data/Application/FFE03BC8-06FD-43F9-ADC4-EB7DF9C3824C/Documents/mmkv/mmkv.default.crc
+2026-12-03 13:27:26.112 Discord[74541:193484] [I] <MemoryFile_OSX.mm:35::tryResetFileProtection> protection on [/Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Data/Application/FFE03BC8-06FD-43F9-ADC4-EB7DF9C3824C/Documents/mmkv/mmkv.default.crc] is (null)
+2026-12-03 13:27:26.112 Discord[74541:193484] [I] <MMKV_IO.mm:86::loadFromFile> loading [mmkv.default] with 11337 actual size, file size 16384, InterProcess 0, meta info version:3
+2026-12-03 13:27:26.112 Discord[74541:193484] [I] <MMKV_IO.mm:91::loadFromFile> loading [mmkv.default] with crc 116659013 sequence 3 version 3
+2026-12-03 13:27:26.113 Discord[74541:193484] [I] <MMKV_IO.mm:135::loadFromFile> loaded [mmkv.default] with 18 key-values
+2026-12-03 13:27:26.142 Discord[74541:193242] [Endcord] Screen share link key: none
+2026-12-03 13:27:26.142 Discord[74541:193242] [Endcord] The screen share link has no port
+2026-12-03 13:27:26.630 Discord[74541:193242] -canOpenURL: failed for URL: "googlechrome:" - error: "The operation couldn’t be completed. (OSStatus error -10814.)"
+2026-12-03 13:27:26.631 Discord[74541:193242] -canOpenURL: failed for URL: "googlechrome-x-callback:" - error: "The operation couldn’t be completed. (OSStatus error -10814.)"
+2026-12-03 13:27:26.778 Discord[74541:193481] [Endcord JS] InteractionManager has been deprecated and will be removed in a future release. Please refactor long tasks into smaller ones, and  use 'requestIdleCallback' instead.
+2026-12-03 13:27:26.923 Discord[74541:193242] -canOpenURL: failed for URL: "fb-messenger://app" - error: "The operation couldn’t be completed. (OSStatus error -10814.)"
+2026-12-03 13:27:26.924 Discord[74541:193242] -canOpenURL: failed for URL: "googlegmail://app" - error: "The operation couldn’t be completed. (OSStatus error -10814.)"
+2026-12-03 13:27:26.924 Discord[74541:193242] -canOpenURL: failed for URL: "tg://app" - error: "The operation couldn’t be completed. (OSStatus error -10814.)"
+2026-12-03 13:27:26.925 Discord[74541:193242] -canOpenURL: failed for URL: "twitter://app" - error: "The operation couldn’t be completed. (OSStatus error -10814.)"
+2026-12-03 13:27:26.926 Discord[74541:193242] -canOpenURL: failed for URL: "whatsapp://app" - error: "The operation couldn’t be completed. (OSStatus error -10814.)"
+2026-12-03 13:27:26.926 Discord[74541:193242] -canOpenURL: failed for URL: "line://app" - error: "The operation couldn’t be completed. (OSStatus error -10814.)"
+2026-12-03 13:27:27.319 Discord[74541:193481] [Endcord JS] getHost: "Invalid URL - host not found" for scriptURL - Falling back to localhost
+2026-12-03 13:27:27.506 Discord[74541:193481] [Endcord JS] Using Storekit 2
+2026-12-03 13:27:28.159 Discord[74541:193481] [Endcord JS] Running "Discord"
+2026-12-03 13:27:28.163 Discord[74541:193485] [I] <MMKV_OSX.mm:290::enumerateKeys> enumerate [mmkv.default] begin
+2026-12-03 13:27:28.163 Discord[74541:193485] [I] <MMKV_OSX.mm:308::enumerateKeys> enumerate [mmkv.default] finish
+2026-12-03 13:27:28.163 Discord[74541:193485] [I] <MMKV.mm:285::clearMemoryCache> clearMemoryCache [mmkv.default]
+2026-12-03 13:27:28.163 Discord[74541:193485] [I] <MemoryFile.mm:103::close> closing fd[0x1d], /Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Data/Application/FFE03BC8-06FD-43F9-ADC4-EB7DF9C3824C/Documents/mmkv/mmkv.default
+2026-12-03 13:27:28.164 Discord[74541:193485] [I] <MemoryFile.mm:103::close> closing fd[0x1f], /Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Data/Application/FFE03BC8-06FD-43F9-ADC4-EB7DF9C3824C/Documents/mmkv/mmkv.default.crc
+2026-12-03 13:27:28.241 Discord[74541:193481] [I] <MemoryFile.mm:97::open> open fd[0x1d], /Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Data/Application/FFE03BC8-06FD-43F9-ADC4-EB7DF9C3824C/Documents/mmkv/mmkv.default.crc
+2026-12-03 13:27:28.242 Discord[74541:193481] [I] <MemoryFile_OSX.mm:35::tryResetFileProtection> protection on [/Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Data/Application/FFE03BC8-06FD-43F9-ADC4-EB7DF9C3824C/Documents/mmkv/mmkv.default.crc] is (null)
+2026-12-03 13:27:28.242 Discord[74541:193481] [I] <MemoryFile.mm:97::open> open fd[0x1f], /Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Data/Application/FFE03BC8-06FD-43F9-ADC4-EB7DF9C3824C/Documents/mmkv/mmkv.default
+2026-12-03 13:27:28.242 Discord[74541:193481] [I] <MemoryFile_OSX.mm:35::tryResetFileProtection> protection on [/Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Data/Application/FFE03BC8-06FD-43F9-ADC4-EB7DF9C3824C/Documents/mmkv/mmkv.default] is (null)
+2026-12-03 13:27:28.243 Discord[74541:193481] [I] <MMKV_IO.mm:86::loadFromFile> loading [mmkv.default] with 11802 actual size, file size 16384, InterProcess 0, meta info version:3
+2026-12-03 13:27:28.243 Discord[74541:193481] [I] <MMKV_IO.mm:91::loadFromFile> loading [mmkv.default] with crc 3188149873 sequence 3 version 3
+2026-12-03 13:27:28.243 Discord[74541:193481] [I] <MMKV_IO.mm:135::loadFromFile> loaded [mmkv.default] with 18 key-values
+2026-12-03 13:27:28.283 Discord[74541:193481] [Endcord JS] Requested message xb78ZZ does not have a value in the requested locale en-US nor the default locale en-US
+2026-12-03 13:27:28.283 Discord[74541:193481] [Endcord JS] Requested message wviqA6 does not have a value in the requested locale en-US nor the default locale en-US
+2026-12-03 13:27:28.286 Discord[74541:193481] [Endcord JS] Requested message xb78ZZ does not have a value in the requested locale en-US nor the default locale en-US
+2026-12-03 13:27:28.286 Discord[74541:193481] [Endcord JS] Requested message wviqA6 does not have a value in the requested locale en-US nor the default locale en-US
+2026-12-03 13:27:28.635 Discord[74541:193375] [I] <MMKV_IO.mm:372::ensureMemorySize> extending [mmkv.default] file size from 16384 to 32768, incoming size:180, future usage:5550
+2026-12-03 13:27:28.636 Discord[74541:193375] [I] <MMKV_IO.mm:456::writeActualSize> [mmkv.default] increase sequence to 4, crc 1937726994, actualSize 10703
+2026-12-03 13:27:33.364 Discord[74541:193242] [Endcord] Screen share link key: found
+2026-12-03 13:27:33.366 Discord[74541:193242] [Endcord] Screen share link: connected

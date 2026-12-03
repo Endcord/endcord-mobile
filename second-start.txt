@@ -1,0 +1,23 @@
+2026-12-03 13:25:18.744930+0000 Discord[67259:175796] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:25:41.737970+0000 Discord[67259:179108] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:25:41.744769+0000 Discord[67259:179108] [Endcord] Initializing theme (5 semantic colors, 0 raw colors)
+2026-12-03 13:25:41.781828+0000 Discord[67259:179108] [Endcord] Processing 0 raw color methods
+2026-12-03 13:25:41.793154+0000 Discord[67259:179108] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:25:41.794923+0000 Discord[67259:179108] [Endcord] Discord's bundle has bytecode version 98
+2026-12-03 13:25:41.796168+0000 Discord[67259:179108] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:25:41.828431+0000 Discord[67259:175862] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:25:41.828711+0000 Discord[67259:175862] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:25:41.832535+0000 Discord[67259:175862] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/endcord.js
+2026-12-03 13:25:41.877247+0000 Discord[67259:175862] [Endcord] The saved bundle is the latest release
+2026-12-03 13:25:42.519835+0000 Discord[67259:175796] [Endcord] Screen share link key: none
+2026-12-03 13:25:42.519998+0000 Discord[67259:175796] [Endcord] The screen share link has no port
+2026-12-03 13:25:57.660862+0000 Discord[67259:175796] [Endcord] SmoothType: caret on, 0 message boxes seen
+2026-12-03 13:25:57.660944+0000 Discord[67259:175796] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-03 13:25:58.496622+0000 Discord[67259:179108] [Endcord] Screen privacy: recents
+2026-12-03 13:25:58.496750+0000 Discord[67259:179108] [Endcord] Screen privacy: off
+2026-12-03 13:25:58.618412+0000 Discord[67259:175796] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-03 13:25:58.618466+0000 Discord[67259:175796] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-03 13:26:00.907700+0000 Discord[67259:175796] [Endcord] SmoothType: caret on, 0 message boxes seen
+2026-12-03 13:26:01.197336+0000 Discord[67259:179108] [Endcord] Screen privacy: recents
+2026-12-03 13:26:21.241711+0000 Discord[67259:175796] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-03 13:26:21.259038+0000 Discord[67259:179108] [Endcord] Screen privacy: off
