@@ -8,7 +8,7 @@ on:
       - "ios-real/**"
 
 env:
-  IPA_URL: https://github.com/ra1ncord/RainTweak/releases/download/v1.2.0/RainTweak.ipa
+  IPA_URL: https://github.com/OMetaVR/Distra/releases/download/v0.1.3/Distra.ipa
 
 permissions:
   contents: read
