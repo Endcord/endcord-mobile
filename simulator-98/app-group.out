@@ -1,0 +1,3 @@
+RESULT PASS app-group app-group-signed: /Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Shared/AppGroup/BA0CAB24-47E4-4986-B9E5-B9A1A90FEB80
+RESULT PASS app-group app-group-moved: kept
+DONE app-group failures=0

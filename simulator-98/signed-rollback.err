@@ -1,0 +1,10 @@
+2026-12-03 13:13:23.806539+0000 Host[20672:61515] [Endcord] Using the default loader config
+2026-12-03 13:13:23.885408+0000 Host[20672:61515] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-03 13:13:23.934050+0000 Host[20672:61543] [Endcord] Using the default loader config
+2026-12-03 13:13:23.936801+0000 Host[20672:61543] [Endcord] Using the default loader config
+2026-12-03 13:13:23.939759+0000 Host[20672:61543] [Endcord] Discord's bundle has bytecode version 98
+2026-12-03 13:13:23.943881+0000 Host[20672:61543] [Endcord] Using the default loader config
+2026-12-03 13:13:23.987455+0000 Host[20672:61539] [Endcord] Using the default loader config
+2026-12-03 13:13:23.989696+0000 Host[20672:61539] [Endcord] Using the default loader config
+2026-12-03 13:13:24.003703+0000 Host[20672:61539] [Endcord] Using the default loader config
+2026-12-03 13:13:24.051904+0000 Host[20672:61539] [Endcord] Refused a release: it's older than one already accepted

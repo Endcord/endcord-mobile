@@ -1,0 +1,15 @@
+2026-12-03 13:12:07.296137+0000 Host[16179:49941] [Endcord] Using the default loader config
+2026-12-03 13:12:07.380382+0000 Host[16179:49941] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-03 13:12:07.463846+0000 Host[16179:49991] [Endcord] Using the default loader config
+2026-12-03 13:12:07.518353+0000 Host[16179:49991] [Endcord] Using the default loader config
+2026-12-03 13:12:07.587830+0000 Host[16179:49991] [Endcord] Using the default loader config
+2026-12-03 13:12:07.588374+0000 Host[16179:49991] [Endcord] Discord's bundle has bytecode version 99
+2026-12-03 13:12:07.592372+0000 Host[16179:49991] [Endcord] Couldn't download the bundle from http://127.0.0.1:4040/endcord.v99.hbc: HTTP 404
+2026-12-03 13:12:07.601678+0000 Host[16179:49991] [Endcord] Downloaded the bundle from http://127.0.0.1:4040/endcord.min.js (64 bytes)
+2026-12-03 13:12:07.605548+0000 Host[16179:49991] [Endcord] [JSI] evaluate error: JSError for 'endcord:bundle': boom
+
+Error: boom
+    at global (endcord:bundle:1:55)
+2026-12-03 13:12:07.605933+0000 Host[16179:49991] [Endcord] Endcord couldn't start: boom
+
+Shake your device for the recovery menu.

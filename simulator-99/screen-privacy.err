@@ -1,0 +1,9 @@
+2026-12-03 13:15:22.811865+0000 Host[26502:75652] [Endcord] Using the default loader config
+2026-12-03 13:15:22.892693+0000 Host[26502:75652] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-03 13:15:22.927716+0000 Host[26502:75652] [Endcord] Screen privacy: recents
+2026-12-03 13:15:22.927906+0000 Host[26502:75652] [Endcord] Screen privacy: all
+2026-12-03 13:15:22.927981+0000 Host[26502:75652] [Endcord] Screen privacy: recents
+2026-12-03 13:15:22.928116+0000 Host[26502:75652] [Endcord] Screen privacy: off
+2026-12-03 13:15:22.928360+0000 Host[26502:75652] [Endcord] Screen privacy: off
+2026-12-03 13:15:22.928457+0000 Host[26502:75652] [Endcord] Screen privacy: recents
+2026-12-03 13:15:27.306286+0000 Host[26502:75652] [Endcord] Screen privacy: off

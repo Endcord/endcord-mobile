@@ -1,0 +1,11 @@
+2026-12-03 13:11:08.024856+0000 Host[13392:43114] [Endcord] Loader config loaded - Custom URL disabled: http://127.0.0.1:4040/custom.js
+2026-12-03 13:11:08.112042+0000 Host[13392:43114] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-03 13:11:08.159822+0000 Host[13392:43138] [Endcord] Loader config loaded - Custom URL disabled: http://127.0.0.1:4040/custom.js
+2026-12-03 13:11:08.161439+0000 Host[13392:43138] [Endcord] Loader config loaded - Custom URL disabled: http://127.0.0.1:4040/custom.js
+2026-12-03 13:11:08.161733+0000 Host[13392:43138] [Endcord] Discord's bundle has bytecode version 99
+2026-12-03 13:11:08.161909+0000 Host[13392:43138] [Endcord] The saved bundle is from http://127.0.0.1:4040/custom.js, which Endcord doesn't load from now
+2026-12-03 13:11:08.162307+0000 Host[13392:43138] [Endcord] Loader config loaded - Custom URL disabled: http://127.0.0.1:4040/custom.js
+2026-12-03 13:11:08.162376+0000 Host[13392:43138] [Endcord] The saved bundle is from http://127.0.0.1:4040/custom.js, which Endcord doesn't load from now
+2026-12-03 13:11:08.165615+0000 Host[13392:43138] [Endcord] Loader config loaded - Custom URL disabled: http://127.0.0.1:4040/custom.js
+2026-12-03 13:11:08.550467+0000 Host[13392:43138] [Endcord] Loader config loaded - Custom URL disabled: http://127.0.0.1:4040/custom.js
+2026-12-03 13:11:08.569883+0000 Host[13392:43138] [Endcord] Downloaded the bundle from http://127.0.0.1:4040/endcord.v99.hbc (402 bytes)

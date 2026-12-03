@@ -1,0 +1,6 @@
+run: https://github.com/Endcord/endcord-mobile/actions/runs/47111359943
+commit: ab2302f2ea504768f6a5dd499c0ced49d802f67a
+tweak: success 1.0.8
+simulator: success
+ipa: success
+discord: 354.0

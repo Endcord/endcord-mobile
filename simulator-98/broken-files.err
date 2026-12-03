@@ -1,0 +1,14 @@
+2026-12-03 13:11:04.498667+0000 Host[13560:44313] [Endcord] Applying fonts before hooks...
+2026-12-03 13:11:04.500886+0000 Host[13560:44313] [Endcord] fonts.json has no font Endcord can use
+2026-12-03 13:11:04.561787+0000 Host[13560:44313] [Endcord] Using the default loader config
+2026-12-03 13:11:04.640561+0000 Host[13560:44313] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-03 13:11:04.735852+0000 Host[13560:44344] [Endcord] Using the default loader config
+2026-12-03 13:11:04.744373+0000 Host[13560:44344] [Endcord] Using the default loader config
+2026-12-03 13:11:04.745176+0000 Host[13560:44344] [Endcord] Discord's bundle has bytecode version 98
+2026-12-03 13:11:04.745827+0000 Host[13560:44344] [Endcord] Using the default loader config
+2026-12-03 13:11:04.747886+0000 Host[13560:44313] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-03 13:11:04.768070+0000 Host[13560:44331] [Endcord] Using the default loader config
+2026-12-03 13:11:04.768762+0000 Host[13560:44331] [Endcord] Using the default loader config
+2026-12-03 13:11:04.776459+0000 Host[13560:44331] [Endcord] Using the default loader config
+2026-12-03 13:11:04.855742+0000 Host[13560:44331] [Endcord] Using the default loader config
+2026-12-03 13:11:04.864882+0000 Host[13560:44331] [Endcord] The bundle at http://127.0.0.1:4040/endcord.v98.hbc hasn't changed

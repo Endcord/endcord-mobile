@@ -1,0 +1,20 @@
+2026-12-03 13:11:27.118573+0000 Host[14967:47680] [Endcord] Using the default loader config
+2026-12-03 13:11:27.212277+0000 Host[14967:47680] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-03 13:11:27.275744+0000 Host[14967:47697] [Endcord] Using the default loader config
+2026-12-03 13:11:27.276774+0000 Host[14967:47697] [Endcord] Initializing theme (4 semantic colors, 6 raw colors)
+2026-12-03 13:11:27.280693+0000 Host[14967:47697] [Endcord] Processing 6 raw color methods
+2026-12-03 13:11:27.308999+0000 Host[14967:47697] [Endcord] Skipping raw color new: it isn't a color name
+2026-12-03 13:11:27.321646+0000 Host[14967:47697] [Endcord] Skipping raw color colorWithRed:green:blue:alpha:: it isn't a color name
+2026-12-03 13:11:27.323018+0000 Host[14967:47697] [Endcord] Skipping raw color alloc: it isn't a color name
+2026-12-03 13:11:27.324897+0000 Host[14967:47697] [Endcord] Skipping raw color blackColor: it isn't a color name
+2026-12-03 13:11:27.335181+0000 Host[14967:47697] [Endcord] Using the default loader config
+2026-12-03 13:11:27.336881+0000 Host[14967:47697] [Endcord] Discord's bundle has bytecode version 98
+2026-12-03 13:11:27.338073+0000 Host[14967:47697] [Endcord] Using the default loader config
+2026-12-03 13:11:27.339317+0000 Host[14967:47697] [Endcord] Applied theme color: backgroundPrimary
+2026-12-03 13:11:27.339832+0000 Host[14967:47697] [Endcord] Applied theme color: headerPrimary
+2026-12-03 13:11:27.340098+0000 Host[14967:47697] [Endcord] Applied raw color: PRIMARY_500
+2026-12-03 13:11:27.360086+0000 Host[14967:47691] [Endcord] Using the default loader config
+2026-12-03 13:11:27.361685+0000 Host[14967:47691] [Endcord] Using the default loader config
+2026-12-03 13:11:27.369120+0000 Host[14967:47691] [Endcord] Using the default loader config
+2026-12-03 13:11:27.443551+0000 Host[14967:47691] [Endcord] Using the default loader config
+2026-12-03 13:11:27.485645+0000 Host[14967:47691] [Endcord] The bundle at http://127.0.0.1:4040/endcord.v98.hbc hasn't changed

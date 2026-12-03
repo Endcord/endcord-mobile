@@ -1,0 +1,4 @@
+RESULT PASS signed-newer bundle: ran hbc2, saved from http://127.0.0.1:4040/endcord.v98.hbc | "f409c480f63ed568945623cc2110fe6924e60d10"
+RESULT PASS signed-newer no-alert: 
+SCREENSHOT signed-newer
+DONE signed-newer failures=0

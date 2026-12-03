@@ -1,0 +1,8 @@
+RESULT PASS screen-privacy privacy-function: 
+RESULT PASS screen-privacy privacy-modes: recents all recents off off
+RESULT PASS screen-privacy privacy-covers-when-inactive: 1 covers, {{0, 0}, {402, 874}}
+RESULT PASS screen-privacy privacy-one-cover: 1
+SCREENSHOT screen-privacy
+RESULT PASS screen-privacy privacy-uncovers-when-active: 0 left
+RESULT PASS screen-privacy privacy-off: 0 covers
+DONE screen-privacy failures=0

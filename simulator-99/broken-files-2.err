@@ -1,0 +1,14 @@
+2026-12-03 13:11:34.177915+0000 Host[14733:46216] [Endcord] Applying fonts before hooks...
+2026-12-03 13:11:34.183121+0000 Host[14733:46216] [Endcord] Skipping font ggsans-Normal of Bad: its name or link can't be used
+2026-12-03 13:11:34.183301+0000 Host[14733:46216] [Endcord] Skipping font ../evil of Bad: its name or link can't be used
+2026-12-03 13:11:34.257199+0000 Host[14733:46216] [Endcord] Using the default loader config
+2026-12-03 13:11:34.350851+0000 Host[14733:46216] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-03 13:11:34.408046+0000 Host[14733:46247] [Endcord] Using the default loader config
+2026-12-03 13:11:34.431897+0000 Host[14733:46247] [Endcord] Using the default loader config
+2026-12-03 13:11:34.448186+0000 Host[14733:46247] [Endcord] Discord's bundle has bytecode version 99
+2026-12-03 13:11:34.449317+0000 Host[14733:46247] [Endcord] Using the default loader config
+2026-12-03 13:11:34.513338+0000 Host[14733:46240] [Endcord] Using the default loader config
+2026-12-03 13:11:34.513594+0000 Host[14733:46240] [Endcord] Using the default loader config
+2026-12-03 13:11:34.520412+0000 Host[14733:46240] [Endcord] Using the default loader config
+2026-12-03 13:11:34.618315+0000 Host[14733:46240] [Endcord] Using the default loader config
+2026-12-03 13:11:34.673381+0000 Host[14733:46240] [Endcord] The bundle at http://127.0.0.1:4040/endcord.v99.hbc hasn't changed

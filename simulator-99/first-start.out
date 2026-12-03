@@ -1,0 +1,17 @@
+RESULT PASS first-start bundle: ran hbc, saved from http://127.0.0.1:4040/endcord.v99.hbc | "9a6e02ca75ed7c3be2f3b25a8adabaa9b7b4ec70"
+RESULT PASS first-start saved-source: http://127.0.0.1:4040/endcord.v99.hbc
+"9a6e02ca75ed7c3be2f3b25a8adabaa9b7b4ec70"
+RESULT PASS first-start loader-identity: EndcordTweak 1.0.8 themes=true fontPatch=2 storedTheme=null
+RESULT PASS first-start bridge-sync: revenge.info = EndcordTweak 1.0.8
+RESULT PASS first-start bridge-unknown-method: Method not implemented: revenge.nope
+RESULT PASS first-start bridge-smooth-type: undefined
+RESULT PASS first-start bridge-no-payload-throws: 
+RESULT PASS first-start bridge-cyclic-args: The value is nested too deeply to pass to the loader
+RESULT PASS first-start bridge-async: EndcordTweak
+RESULT PASS first-start discord-init-ran: %orig before Endcord
+RESULT PASS first-start sideloading-bundle-id: Discord's code sees com.hammerandchisel.discord
+RESULT PASS first-start sideloading-info: com.hammerandchisel.discord
+RESULT PASS first-start sideloading-app-group: /Users/runner/Library/Developer/CoreSimulator/Devices/40A21894-B2EA-46E8-86C3-96B6C28B749F/data/Containers/Shared/AppGroup/D7180E49-37B1-4C74-8832-CA3F0DAA0212
+RESULT PASS first-start no-alert: 
+SCREENSHOT first-start
+DONE first-start failures=0

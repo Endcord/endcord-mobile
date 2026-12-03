@@ -1,0 +1,2 @@
+2026-12-03 13:16:04.277977+0000 Host[28342:79906] [Endcord] Using the default loader config
+2026-12-03 13:16:04.336429+0000 Host[28342:79906] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.

@@ -1,0 +1,10 @@
+2026-12-03 13:10:26.541931+0000 Host[11311:37930] [Endcord] Using the default loader config
+2026-12-03 13:10:26.647019+0000 Host[11311:37930] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-03 13:10:26.757717+0000 Host[11311:37947] [Endcord] Using the default loader config
+2026-12-03 13:10:26.775558+0000 Host[11311:37947] [Endcord] Using the default loader config
+2026-12-03 13:10:26.933701+0000 Host[11311:37947] [Endcord] Using the default loader config
+2026-12-03 13:10:26.934677+0000 Host[11311:37947] [Endcord] Discord's bundle has bytecode version 99
+2026-12-03 13:10:26.940005+0000 Host[11311:37947] [Endcord] Couldn't download the bundle from http://127.0.0.1:4040/endcord.v99.hbc: HTTP 503
+2026-12-03 13:10:26.945315+0000 Host[11311:37947] [Endcord] Couldn't download the bundle from http://127.0.0.1:4040/endcord.min.js: HTTP 503
+2026-12-03 13:10:26.948365+0000 Host[11311:37947] [Endcord] Successfully restored bundle from backup
+2026-12-03 13:10:26.949420+0000 Host[11311:37947] [Endcord] Using the default loader config

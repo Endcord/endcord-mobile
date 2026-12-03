@@ -1,0 +1,13 @@
+2026-12-03 13:12:25.791023+0000 Host[17773:54457] [Endcord] Using the default loader config
+2026-12-03 13:12:25.877995+0000 Host[17773:54457] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-03 13:12:25.957873+0000 Host[17773:54481] [Endcord] Using the default loader config
+2026-12-03 13:12:25.959412+0000 Host[17773:54481] [Endcord] Using the default loader config
+2026-12-03 13:12:25.960253+0000 Host[17773:54481] [Endcord] Discord's bundle has bytecode version 98
+2026-12-03 13:12:25.966041+0000 Host[17773:54481] [Endcord] Using the default loader config
+2026-12-03 13:12:25.974113+0000 Host[17773:54481] [Endcord] The saved bundle doesn't match its signed release
+2026-12-03 13:12:25.987387+0000 Host[17773:54481] [Endcord] Using the default loader config
+2026-12-03 13:12:25.987762+0000 Host[17773:54481] [Endcord] Using the default loader config
+2026-12-03 13:12:25.988352+0000 Host[17773:54481] [Endcord] The saved bundle doesn't match its signed release
+2026-12-03 13:12:25.991414+0000 Host[17773:54481] [Endcord] Using the default loader config
+2026-12-03 13:12:26.060967+0000 Host[17773:54481] [Endcord] Using the default loader config
+2026-12-03 13:12:26.074438+0000 Host[17773:54481] [Endcord] Downloaded the bundle from http://127.0.0.1:4040/endcord.v98.hbc (406 bytes)

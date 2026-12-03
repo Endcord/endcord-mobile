@@ -1,0 +1,7 @@
+2026-12-03 13:13:34.712034+0000 Host[21280:62920] [Endcord] Using the default loader config
+2026-12-03 13:13:34.765383+0000 Host[21280:62920] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-03 13:13:34.802386+0000 Host[21280:62953] [Endcord] Using the default loader config
+2026-12-03 13:13:34.828886+0000 Host[21280:62953] [Endcord] Using the default loader config
+2026-12-03 13:13:34.920252+0000 Host[21280:62953] [Endcord] Refused a release: it's older than one already accepted
+2026-12-03 13:13:34.921260+0000 Host[21280:62953] [Endcord] No backup bundle found to restore
+2026-12-03 13:13:34.921466+0000 Host[21280:62953] [Endcord] Endcord couldn't load: The download didn't pass Endcord's security check, so it wasn't run.
