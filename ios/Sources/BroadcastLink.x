@@ -46,11 +46,13 @@
 - (void)finishBroadcastWithError:(NSError *)error;
 @end
 
+/** The key, once found; not finding it is looked into again on the next call, as the files may come later */
 static NSData *linkKey(void)
 {
     static NSData *key;
-    static dispatch_once_t onceToken;
-    dispatch_once(&onceToken, ^{
+    @synchronized([NSData class])
+    {
+        if (key) return key;
         NSBundle *main = NSBundle.mainBundle;
         NSString *extension = isAppExtension()
             ? main.bundlePath
@@ -65,8 +67,8 @@ static NSData *linkKey(void)
             }
         }
         BunnyLog(@"Screen share link key: %@", key ? @"found" : @"none");
-    });
-    return key;
+        return key;
+    }
 }
 
 static NSData *linkProof(const char *role)
