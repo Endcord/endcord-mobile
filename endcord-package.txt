@@ -1,0 +1,2 @@
+    versionCode=357013 minSdk=28 targetSdk=36
+    versionName=357.13 - Stable
