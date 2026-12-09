@@ -1,0 +1,28 @@
+Which Endcord?
+Endcord Classic
+Endcord
+On the current Discord app, with 300+ Endcord plugins
+Endcord
+Latest: 357.13 - Stable
+Install
+Recent changes
+plaiboiewlle
+plaiboiewlle
+•
+ab2302f
+12/3/26
+iOS: look for the screen share link key again until it's found
+plaiboiewlle
+plaiboiewlle
+•
+148e41e
+12/3/26
+iOS: build the IPA from Discord 354.0
+plaiboiewlle
+plaiboiewlle
+•
+b4af938
+12/2/26
+Endcord Installer
+Reload
+Open about
