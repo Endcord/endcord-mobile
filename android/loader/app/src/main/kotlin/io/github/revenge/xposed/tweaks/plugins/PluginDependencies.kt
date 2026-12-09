@@ -134,6 +134,16 @@ internal class PluginDependencyGraph(private val manifests: Map<String, PluginMa
             }
         }
 
+        // A plugin is dropped at its first problem, which may be before another of its dependencies was dropped: its
+        // problems are taken again against everything dropped, so each one is reported whatever order plugins came in.
+        // Dropped only ever grows, so each still has the problem it was dropped for.
+        for (id in dropped.keys.toList()) {
+            dropped[id] = dependenciesOf(id).mapNotNull { (depId, dep) ->
+                if (dep.optional) return@mapNotNull null
+                problemOf(depId, dep, if (depId in dropped) null else manifests[depId]?.version)
+            }
+        }
+
         val remaining = manifests.keys.filterTo(mutableSetOf()) { it !in dropped }
         val ordered = mutableListOf<String>()
         val cycles = mutableSetOf<String>()
