@@ -277,5 +277,20 @@ class PluginDependencyGraphTest {
         assertTrue(order.cycles.isEmpty())
     }
 
+    @Test
+    fun `a dropped plugin reports every dropped dependency, whatever order it is looked at in`() {
+        // "top" comes before the two it needs, so the first pass reaches it after bad1 is dropped but before bad2 is
+        val order = graphOf(
+            manifest("bad1", dependencies = arrayOf("gone" to dep())),
+            manifest("top", dependencies = arrayOf("bad1" to dep(), "bad2" to dep())),
+            manifest("bad2", dependencies = arrayOf("gone" to dep())),
+        ).loadOrder()
+
+        val problems = order.dropped["top"]
+        assertEquals(2, problems?.size)
+        assertTrue(problems!!.any { "bad1" in it.reason })
+        assertTrue(problems.any { "bad2" in it.reason })
+    }
+
     // endregion
 }

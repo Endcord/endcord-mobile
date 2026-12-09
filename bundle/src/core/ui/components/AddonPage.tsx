@@ -76,7 +76,8 @@ export function InputAlert(props: { label: string, fetchFn: (url: string) => Pro
         extraContent={
             <Stack style={{ marginTop: -12 }}>
                 <TextInput
-                    ref={input}
+                    // Discord's field passes the ref on to the native one; its types don't say so
+                    {...{ ref: input } as object}
                     autoFocus={true}
                     isClearable={true}
                     value={value}
