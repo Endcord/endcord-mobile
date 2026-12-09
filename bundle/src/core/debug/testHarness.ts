@@ -657,31 +657,63 @@ async function screens() {
         }
     } finally {
         settings.language = previous;
-        // The search field of each list page: the workflow taps it and checks that Android brings the keyboard up
+        // Each text field of the list pages and of the themes: the workflow taps it and checks that Android brings
+        // the keyboard up. With Endcord's own theme applied, as most people have a theme.
         const { Keyboard } = require("react-native");
-        for (const [name, title, render] of [
-            ["plugins", () => Strings.PLUGINS, require("@core/ui/settings/pages/Plugins").default],
-            ["themes", () => Strings.THEMES, require("@core/ui/settings/pages/Themes").default],
-            ["fonts", () => Strings.FONTS, require("@core/ui/settings/pages/Fonts").default],
-        ] as Array<[string, () => string, any]>) {
+        const { createElement } = require("react");
+        const { fetchTheme, selectTheme, getCurrentTheme, themes } = require("@lib/addons/themes");
+        const { builtinThemeId } = require("@lib/addons/themes/builtin");
+        const { openAlert, dismissAlert } = require("@lib/ui/alerts");
+        const { openPage } = require("@plugins/ui/pages");
+        const { findByProps: findProps } = require("@metro");
+        const previousTheme = getCurrentTheme()?.id ?? null;
+        try {
+            await fetchTheme(builtinThemeId("endcord"));
+            await selectTheme(themes[builtinThemeId("endcord")]);
+        } catch (e) {
+            report("screen-error", { name: "keyboard-theme", error: String(e) });
+        }
+        const page = (title: () => string, render: any) => () => showTestScreen({ title: title(), render });
+        const checks: Array<[string, () => void, () => void]> = [
+            ["plugins", page(() => Strings.PLUGINS, require("@core/ui/settings/pages/Plugins").default), () => { }],
+            ["themes", page(() => Strings.THEMES, require("@core/ui/settings/pages/Themes").default), () => { }],
+            ["fonts", page(() => Strings.FONTS, require("@core/ui/settings/pages/Fonts").default), () => { }],
+            // The + button's dialog, which brings the keyboard up by itself
+            ["themes-install", () => {
+                page(() => Strings.THEMES, require("@core/ui/settings/pages/Themes").default)();
+                const { InputAlert } = require("@core/ui/components/AddonPage");
+                openAlert("AddonInputAlert", createElement(InputAlert, { label: Strings.INSTALL_THEME, fetchFn: async () => { } }));
+            }, () => dismissAlert("AddonInputAlert")],
+            // Theme Library as its settings row and as the toolbox opens it, in Discord's own navigator
+            ["themelibrary", page(() => "Theme Library", require("@plugins/themeLibrary").LibraryPage), () => { }],
+            ["themelibrary-modal", () => {
+                showTestScreen(null);
+                openPage("Theme Library", require("@plugins/themeLibrary").LibraryPage);
+            }, () => findProps("pushLazy")?.pop?.()],
+        ];
+        for (const [name, open, close] of checks) {
             const events: string[] = [];
             const subscriptions = ["keyboardDidShow", "keyboardDidHide"].map(event =>
                 Keyboard.addListener(event, () => events.push(event)));
             try {
-                showTestScreen({ title: title(), render });
+                open();
                 await wait(5000);
-                report("keyboard", { name });
-                // The tap, the keyboard and a screenshot
-                await wait(12000);
+                report("keyboard", { name, before: events.slice() });
+                // Two screenshots, the tap and the keyboard
+                await wait(16000);
                 report("keyboard-events", { name, events, visible: Keyboard.isVisible?.() });
             } catch (e) {
                 report("screen-error", { name: `keyboard-${name}`, error: String(e) });
             } finally {
                 subscriptions.forEach(s => s.remove());
                 Keyboard.dismiss();
-                await wait(1000);
+                try { close(); } catch { }
+                await wait(1500);
             }
         }
+        try {
+            await selectTheme(previousTheme ? themes[previousTheme] : null);
+        } catch { }
         // Discord's own pickers, as CustomProfile opens them, with the overlay of the pages out of their way
         showTestScreen(null);
         await wait(1000);

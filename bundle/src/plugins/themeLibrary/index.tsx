@@ -247,7 +247,8 @@ function Library() {
     </Stack>;
 }
 
-function LibraryPage() {
+/** Exported for the self-test, which opens it as the toolbox does */
+export function LibraryPage() {
     const { bottom } = useEdgeInsets();
     return <ScrollView contentContainerStyle={{ padding: 12, paddingBottom: 38 + bottom }} keyboardShouldPersistTaps="handled" keyboardDismissMode="on-drag">
         <Library />

@@ -203,10 +203,13 @@ if __name__ == "__main__":
         sys.exit(0 if tap_text(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 30) else 1)
     elif cmd == "keyboard":
         # Taps the page's text field and says whether the keyboard came up
+        # Whether it came up by itself first (a field that focuses itself), then after a tap
+        before = keyboard_shown()
+        screenshot(sys.argv[2] + "-before")
         tapped = tap_input()
         time.sleep(3)
         shown = tapped and keyboard_shown()
         screenshot(sys.argv[2])
-        print("shown" if shown else ("not-shown" if tapped else "no-field"))
+        print(("shown" if shown else ("not-shown" if tapped else "no-field")) + (" (up before the tap)" if before else ""))
     elif cmd == "dismiss":
         dismiss_dialogs()

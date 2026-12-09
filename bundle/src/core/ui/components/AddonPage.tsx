@@ -47,7 +47,8 @@ interface AddonPageProps<T extends object, I = any> {
 
 const Separator = () => <View style={{ height: 8 }} />;
 
-function InputAlert(props: { label: string, fetchFn: (url: string) => Promise<void>; }) {
+/** Asks for the link of an addon to install; exported for the self-test */
+export function InputAlert(props: { label: string, fetchFn: (url: string) => Promise<void>; }) {
     const [value, setValue] = React.useState("");
     const [error, setError] = React.useState("");
     const [isFetching, setIsFetching] = React.useState(false);

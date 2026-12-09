@@ -62,8 +62,8 @@ launch_endcord() {
                 taken="$taken keyboard-$page"
                 result=$(python3 "$SCRIPTS/ui.py" keyboard "$name-keyboard-$page" | tail -n 1)
                 case "$result" in
-                    shown) pass "$name: the keyboard opens on the $page page's search" ;;
-                    *) fail "$name: no keyboard on the $page page's search ($result)" ;;
+                    shown*) pass "$name: the keyboard opens on $page's text field $result" ;;
+                    *) fail "$name: no keyboard on $page's text field ($result)" ;;
                 esac
             ;; esac
         done
