@@ -1,0 +1,813 @@
+--------- beginning of main
+12-09 20:30:21.689   514  1615 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-09 20:30:21.692  1617  1938 I AiAiEcho: Predicting[0]: 
+12-09 20:30:21.692  1617  1938 I AiAiEcho: EchoTargets: 
+12-09 20:30:21.692  1617  1938 I AiAiEcho: Filtered by AiAi flag check: 
+12-09 20:30:21.692  1617  1938 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-09 20:30:21.692  1095  2118 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=21, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@93c0afa
+12-09 20:30:21.701  1754  2651 I A       : Using proto config with mendel
+--------- beginning of kernel
+12-09 20:30:21.904     0     0 I binder_alloc: 12474: binder_alloc_buf, no vma
+12-09 20:30:21.906     0     0 I binder  : cannot allocate buffer: vma cleared, target dead or dying
+12-09 20:30:21.906     0     0 I binder  : 514:537 transaction async to 12474:0 failed 1005605/29189/-3, size 880-16 line 3406
+12-09 20:30:21.703   514   537 E IPCThreadState: Binder transaction failure: 1005605/29189/-3
+--------- beginning of system
+12-09 20:30:21.704   514   537 W WindowManager: Failed to deliver inset control state change to w=Window{fa5317e u0 com.endcord.next/com.discord.main.MainDefault}
+12-09 20:30:21.704   514   537 W WindowManager: android.os.DeadObjectException
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.view.IWindow$Stub$Proxy.insetsControlChanged(IWindow.java:479)
+12-09 20:30:21.704   514   537 W WindowManager: 	at com.android.server.wm.WindowState.notifyInsetsControlChanged(WindowState.java:3802)
+12-09 20:30:21.704   514   537 W WindowManager: 	at com.android.server.wm.InsetsStateController.lambda$notifyPendingInsetsControlChanged$3(InsetsStateController.java:343)
+12-09 20:30:21.704   514   537 W WindowManager: 	at com.android.server.wm.InsetsStateController.$r8$lambda$8yykPRG1GyNq_J17QvL9d5xANMc(InsetsStateController.java:0)
+12-09 20:30:21.704   514   537 W WindowManager: 	at com.android.server.wm.InsetsStateController$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
+12-09 20:30:21.704   514   537 W WindowManager: 	at com.android.server.wm.WindowAnimator.executeAfterPrepareSurfacesRunnables(WindowAnimator.java:294)
+12-09 20:30:21.704   514   537 W WindowManager: 	at com.android.server.wm.WindowAnimator.animate(WindowAnimator.java:202)
+12-09 20:30:21.704   514   537 W WindowManager: 	at com.android.server.wm.WindowAnimator.lambda$new$1(WindowAnimator.java:99)
+12-09 20:30:21.704   514   537 W WindowManager: 	at com.android.server.wm.WindowAnimator.$r8$lambda$aHNu1uhcqxihX5NZc4McDDQPAyw(WindowAnimator.java:0)
+12-09 20:30:21.704   514   537 W WindowManager: 	at com.android.server.wm.WindowAnimator$$ExternalSyntheticLambda1.doFrame(R8$$SyntheticClass:0)
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1337)
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348)
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.view.Choreographer.doCallbacks(Choreographer.java:952)
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.view.Choreographer.doFrame(Choreographer.java:878)
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322)
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.os.Looper.loop(Looper.java:294)
+12-09 20:30:21.704   514   537 W WindowManager: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-09 20:30:21.704   514   537 W WindowManager: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+12-09 20:30:21.706   514  2639 V ActivityManager: Got obituary of 12474:com.endcord.next
+12-09 20:30:21.706   514  2104 I WindowManager: WIN DEATH: Window{fa5317e u0 com.endcord.next/com.discord.main.MainDefault}
+12-09 20:30:21.706   514  2104 W InputManager-JNI: Input channel object 'fa5317e com.endcord.next/com.discord.main.MainDefault (client)' was disposed without first being removed with the input manager!
+12-09 20:30:21.706   514  1740 I ImeTracker: com.endcord.next:15f5e077: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+12-09 20:30:21.707   514  1740 I ImeTracker: com.endcord.next:15f5e077: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-09 20:30:21.708  1617  1938 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-09 20:30:21.714   334   334 I Zygote  : Process 12474 exited due to signal 9 (Killed)
+12-09 20:30:21.921     0     0 I init    : Untracked pid 12693 received signal 9
+12-09 20:30:21.922     0     0 I init    : Untracked pid 12693 did not have an associated service entry and will not be reaped
+12-09 20:30:21.721  1754  1754 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-09 20:30:21.723   514   769 D ConnectivityService: releasing NetworkRequest [ REQUEST id=181, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10195 RequestorUid: 10195 RequestorPkg: com.endcord.next UnderlyingNetworks: Null] ] (release request)
+12-09 20:30:21.723   514   769 D ConnectivityService: releasing NetworkRequest [ REQUEST id=184, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10195 RequestorUid: 10195 RequestorPkg: com.endcord.next UnderlyingNetworks: Null] ] (release request)
+12-09 20:30:21.737   514   533 V WindowManager: Sent Transition #19 createdAt=12-09 20:30:21.641 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=14 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.endcord.next/com.discord.main.MainDefault } baseActivity=null topActivity=null origActivity=ComponentInfo{com.endcord.next/com.discord.main.MainDefault} realActivity=ComponentInfo{com.endcord.next/com.discord.main.MainActivity} numActivities=0 lastActiveTime=1209608 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{f50907a Task{7f8f640 #14 type=standard A=10195:com.endcord.next}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-09 20:30:21.737   514   533 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-09 20:30:21.737   514   533 V WindowManager:     info={id=19 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{f50907a Task{7f8f640 #14 type=standard A=10195:com.endcord.next}}} m=CLOSE f=NONE leash=Surface(name=Task=14)/@0x392b6e sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{8020b52 Task{b8c23d1 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x5e2f547 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{3ed37be token=android.os.Binder@240ee1a})/@0x4a473eb sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-09 20:30:21.739   842   873 V WindowManagerShell: onTransitionReady android.os.BinderProxy@a329511: {id=19 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@b96e113} m=CLOSE f=NONE leash=Surface(name=Task=14)/@0x7097477 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@f83cf50} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xb8d08e4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{3ed37be token=android.os.Binder@240ee1a})/@0x81a714d sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-09 20:30:21.739   842   873 V WindowManagerShell: Playing animation for (#19)android.os.BinderProxy@a329511@0
+12-09 20:30:21.739   842   873 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@7a2854
+12-09 20:30:21.739   842   873 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@144f3fd
+12-09 20:30:21.739   842   873 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@f6128f2
+12-09 20:30:21.739   842   873 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@4045b43
+12-09 20:30:21.739   842   873 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-09 20:30:21.739   842   873 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@27b75c0
+12-09 20:30:21.739   842   873 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@ef1d2f9
+12-09 20:30:21.739   842   873 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@d4e23e
+12-09 20:30:21.739   842   873 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=19 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@b96e113} m=CLOSE f=NONE leash=Surface(name=Task=14)/@0x7097477 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@f83cf50} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xb8d08e4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{3ed37be token=android.os.Binder@240ee1a})/@0x81a714d sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-09 20:30:21.739   842   873 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a1f6012, appThread = android.app.IApplicationThread$Stub$Proxy@e8d93e3, debugName = LauncherToDream }}
+12-09 20:30:21.740   842   873 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@9e951e0, appThread = android.app.IApplicationThread$Stub$Proxy@28a4c99, debugName = QuickstepLaunchHome }}
+12-09 20:30:21.740   842   873 V WindowManagerShell:  Delegate animation for #19 to null
+12-09 20:30:21.740   842   873 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@303efbb
+12-09 20:30:21.740   842   873 V WindowManagerShell: start default transition animation, info = {id=19 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@b96e113} m=CLOSE f=NONE leash=Surface(name=Task=14)/@0x7097477 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@f83cf50} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xb8d08e4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{3ed37be token=android.os.Binder@240ee1a})/@0x81a714d sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-09 20:30:21.740   842   873 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@c423e4e animAttr=0x10 type=CLOSE isEntrance=true
+12-09 20:30:21.741   842   873 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@3b17d05 animAttr=0x11 type=CLOSE isEntrance=false
+12-09 20:30:21.741   842   873 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@303efbb
+12-09 20:30:21.746   842   873 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#19)android.os.BinderProxy@a329511@0
+12-09 20:30:21.747   514  1741 W WindowManager: Exception thrown during dispatchAppVisibility Window{fa5317e u0 com.endcord.next/com.discord.main.MainDefault EXITING}
+12-09 20:30:21.747   514  1741 W WindowManager: android.os.DeadObjectException
+12-09 20:30:21.747   514  1741 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at android.view.IWindow$Stub$Proxy.dispatchAppVisibility(IWindow.java:546)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at com.android.server.wm.WindowState.sendAppVisibilityToClients(WindowState.java:3271)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at com.android.server.wm.WindowContainer.sendAppVisibilityToClients(WindowContainer.java:1221)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at com.android.server.wm.WindowToken.setClientVisible(WindowToken.java:409)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at com.android.server.wm.ActivityRecord.setClientVisible(ActivityRecord.java:6946)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at com.android.server.wm.ActivityRecord.postApplyAnimation(ActivityRecord.java:5637)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at com.android.server.wm.ActivityRecord.commitVisibility(ActivityRecord.java:5580)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at com.android.server.wm.Transition.finishTransition(Transition.java:1151)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at com.android.server.wm.TransitionController.finishTransition(TransitionController.java:868)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.finishTransition(WindowOrganizerController.java:396)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at android.window.IWindowOrganizerController$Stub.onTransact(IWindowOrganizerController.java:286)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.onTransact(WindowOrganizerController.java:181)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-09 20:30:21.747   514  1741 W WindowManager: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-09 20:30:21.748  1754  2651 I A       : Using proto config with mendel
+12-09 20:30:21.748   514  1741 I Process : Sending signal. PID: 12474 SIG: 9
+12-09 20:30:21.750   514   533 V WindowManager: Finish Transition #19: created at 12-09 20:30:21.641 collect-started=0.024ms request-sent=0.089ms started=7.393ms ready=7.385ms sent=94.743ms finished=105.028ms
+12-09 20:30:21.760   514   591 I ImeTracker: com.google.android.apps.nexuslauncher:a10f7b02: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-09 20:30:21.761   514   591 I ImeTracker: com.google.android.apps.nexuslauncher:a10f7b02: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-09 20:30:21.762   514   536 W ActivityManager: setHasOverlayUi called on unknown pid: 12474
+12-09 20:30:21.766  1529  1529 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+12-09 20:30:21.767  1529  1529 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-09 20:30:21.767  1529  1529 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-09 20:30:21.767  1529  1529 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-09 20:30:21.767  1529  1529 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-09 20:30:21.770   842   873 V WindowManagerShell: Track 0 became idle
+12-09 20:30:21.770   842   873 V WindowManagerShell: All active transition animations finished
+12-09 20:30:21.771   842   902 D EGL_emulation: app_time_stats: avg=406.10ms min=11.61ms max=1190.36ms count=3
+12-09 20:30:21.778   398   398 E BpTransactionCompletedListener: Failed to transact (-32)
+12-09 20:30:21.779  1754  1754 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=24, right=0, bottom=0}
+12-09 20:30:21.781  1754  1754 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=24, right=0, bottom=0}
+12-09 20:30:21.788  1095  1095 D SearchTargetUtil:  query= size=15
+12-09 20:30:21.789  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=dodgers skubal trade negotiations boras,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=dodgers skubal trade negotiations boras searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: c1460892-eeee-4b85-b4df-2ea2377d06d9
+12-09 20:30:21.789  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=kate middleton crystal manicure trend,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=kate middleton crystal manicure trend searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: f8158f3b-6a7a-4a5c-acce-9d45ca999fa6
+12-09 20:30:21.789  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=tina puppy instagram rescue video,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=tina puppy instagram rescue video searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 03be8ad7-56ba-4cb3-b68f-887e0c000631
+12-09 20:30:21.789  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=2028 hyundai santa fe,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=2028 hyundai santa fe searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 1987d9b9-b32e-45fe-a528-abe3953279b7
+12-09 20:30:21.789  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nasa probe solar system edge,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=nasa probe solar system edge searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: ecded23a-b40c-4c27-a305-710e778f1f19
+12-09 20:30:21.789  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=playstation games,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=playstation games searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: f2dcae21-0a31-4a68-8462-0b4939fa18cd
+12-09 20:30:21.789  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=only murders cast,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=only murders cast searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 76c5cdbd-7065-4c04-92b2-d0a9144b2bf1
+12-09 20:30:21.789  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=magnus shark ocearch north carolina,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=magnus shark ocearch north carolina searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 1cb9ac4f-6246-4633-9ba4-bd7ab255d6b7
+12-09 20:30:21.790  1095  1095 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAhCAMAAACoVtiLAAAA/1BMVEX///8AXLnODi0AXr0AS7QAVbfXABrKAAAAWLgAUrsAT7UAWrjUBCHLAAz23N7NACfMAB7Q2+6XstwAUrbqrrTSAAAAWb7fAADQABTMABf55efrs7jXUmDkk5vVQFLVWWjE0urt8vnyz9N+OoBQgMaHpdWyxOOjud+7y+ff5/TTMkU5ecYYTapUiMx7R4utJ1faABB0O4PAJEjBGD2ULmxkPYucLmc1Wq+HO3uoKlzJEDFfR5MiaL5ylc+DRIVHT6G1Ik0AOa9LQpjmhouvADyeKl7kwsvcbnnwwcfnoKjrfISMT4i9q8QkQKBGKIq6t9S7lrO9gZ60Y4eqUXuaGV7YgoQPAAACV0lEQVQ4jZWUi3aiMBCGhwQIKBAQwRJLsd61KlpRW8Xq1m2ru9u9v/+zbPByuu1qV/8DB074/klmkgHgZF0EmcLlKYaiU1JFqVypWtsBq1rL1OqNw44mFYS0ItkpUShXMleiatutlq2q7foBQ9bpYGGttOK2SiHK5bqyjMJeys3sd5DrjQHjTj/XjwYtKZI1LnloK1Vrz9qC7mjN98xwkFJ5NjU86tzcjjVZnriplCjF5WmlVrAau9rknTss4FFYsuMMj3d5WcezyWAym3TmuRs+eZpnKNk8xw9xYbumEAujgdKuVaexq3IN10vS0G0kl7b5CYp4tasjNLt8FMfxfSkKr/v9/lhDG1GqTTaGtFi2XpJYRBjj3kfnzDnziK57um5S/kgs/Qe8xq/+wgEebdwhWfYUMH/BWNFnbHHB2JI7aDTEQjr1GgeYug+ytwQjAAPysMwDrM4BmI5oaHJ8l+qLxJ6M9CLH+EEhJgIfVkuWBYJQd6YK/264pc4p0nlsYLAixIAsfzEYECqX7OqenU4MNICmwUMnYJFPZhQZjD9ForWHB8A3Gg1879xvUt/3nwhZ+B4JfPmzup+HhmgimlwUmVwIrW9ngA/2SWNG0GtReS5OD+L8AH3xzFf49X18YDmJ6m3+cUF1TzNNamoyip7jfdV50eNXtZ2pfvv+4+evYTR4VqfvRF+r6NzxHpUUBWNXrfyP3hh2h7J91B9kuW1rSSgcgyc9lxz79OFCvtXKmWHBfq+Qb7RwePjK0TjA+dgVjg/Pdfa7fQoOjDyexEPeOI0/SX8AbOg+LI7WjroAAAAASUVORK5CYII=,suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=true,is_personal=false,suggest_raw_text=college football,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=college football searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 9c938c1d-f30e-4f38-a9d8-3a37e96bbb2b
+12-09 20:30:21.790  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=doritos protein spicy sweet chili,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=doritos protein spicy sweet chili searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 853fb3e9-51e5-48c5-ad30-356709145e9c
+12-09 20:30:21.790  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nancy grace roman space telescope images,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=nancy grace roman space telescope images searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 8aedbfdc-ad51-4e8c-a320-6b2b9b11403a
+12-09 20:30:21.790  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=maddix alotis waimea bay wave,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=maddix alotis waimea bay wave searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: f10a1611-1568-4918-af88-4985cc0a4c20
+12-09 20:30:21.790  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=today wordle hints,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=today wordle hints searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 3909ed56-e239-4aa2-9d18-6145c5abc379
+12-09 20:30:21.790  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=checkpoint lab,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=checkpoint lab searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: c4c99ec8-9492-4942-b98d-91a9790a6cae
+12-09 20:30:21.790  1095  1095 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=gukesh sindarov world chess championship,group_id=web305761,response_id=512b14d8-047e-48ff-bdac-19409c00b86e,support_query_builder=false,} searchAction=gukesh sindarov world chess championship searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: be73a09f-0db5-49d0-8277-909009eaff4c
+12-09 20:30:21.835 12713 12713 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 20:30:21.842 12713 12713 I AndroidRuntime: Using default boot image
+12-09 20:30:21.842 12713 12713 I AndroidRuntime: Leaving lock profiling enabled
+12-09 20:30:21.844 12713 12713 I app_process: Core platform API reporting enabled, enforcing=false
+12-09 20:30:21.845 12713 12713 I app_process: Using CollectorTypeCC GC.
+12-09 20:30:21.903 12713 12713 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-09 20:30:21.913 12713 12713 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-09 20:30:21.913 12713 12713 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-09 20:30:21.917 12713 12713 W app_process: Unexpected CPU variant for x86: x86_64.
+12-09 20:30:21.917 12713 12713 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-09 20:30:21.930 12713 12713 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-09 20:30:21.930 12713 12713 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-09 20:30:21.930 12713 12713 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-09 20:30:21.931 12713 12713 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-09 20:30:21.932 12713 12713 W Monkey  : args: [-p, com.endcord.next, -c, android.intent.category.LAUNCHER, 1]
+12-09 20:30:21.932 12713 12713 W Monkey  :  arg: "-p"
+12-09 20:30:21.932 12713 12713 W Monkey  :  arg: "com.endcord.next"
+12-09 20:30:21.932 12713 12713 W Monkey  :  arg: "-c"
+12-09 20:30:21.932 12713 12713 W Monkey  :  arg: "android.intent.category.LAUNCHER"
+12-09 20:30:21.932 12713 12713 W Monkey  :  arg: "1"
+12-09 20:30:21.932 12713 12713 W Monkey  : data="com.endcord.next"
+12-09 20:30:21.932 12713 12713 W Monkey  : data="android.intent.category.LAUNCHER"
+12-09 20:30:21.927 12713 12713 W main    : type=1400 audit(0.0:516): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-09 20:30:21.927 12713 12713 W main    : type=1400 audit(0.0:517): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-09 20:30:21.941   514  1741 W ActivityManager: registerReceiverWithFeature: no app for null
+12-09 20:30:21.927 12713 12713 W main    : type=1400 audit(0.0:518): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-09 20:30:21.942 12713 12713 W System  : No Compatibility callbacks set! Querying change 263076149
+12-09 20:30:21.942 12713 12713 W System  : No Compatibility callbacks set! Querying change 263076149
+12-09 20:30:21.943 12713 12713 W System  : No Compatibility callbacks set! Querying change 263076149
+12-09 20:30:21.945   514  1741 D CompatibilityChangeReporter: Compat change id reported: 161252188; UID 10195; state: DISABLED
+12-09 20:30:21.945   514  1741 W ActivityTaskManager: callingPackage for (uid=2000, pid=12713) has no WPC
+12-09 20:30:21.954   842   888 D SplashScreenView: Build android.window.SplashScreenView{a8a6967 V.E...... ......ID 0,0-0,0}
+12-09 20:30:21.954   842   888 D SplashScreenView: Icon: view: android.widget.ImageView{5b67314 V.ED..... ......I. 0,0-0,0 #10204f0 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@b3747bd size: 192
+12-09 20:30:21.954   842   888 D SplashScreenView: Branding: view: android.view.View{79351b2 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-09 20:30:21.954   842   873 V WindowManagerShell: Transition requested: android.os.BinderProxy@e4a3503 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=15 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.endcord.next/com.discord.main.MainDefault } baseActivity=ComponentInfo{com.endcord.next/com.discord.main.MainActivity} topActivity=ComponentInfo{com.endcord.next/com.discord.main.MainActivity} origActivity=ComponentInfo{com.endcord.next/com.discord.main.MainDefault} realActivity=ComponentInfo{com.endcord.next/com.discord.main.MainActivity} numActivities=1 lastActiveTime=1212103 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@511ac80} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{615a2b9 com.discord.main.MainDefault} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-09 20:30:21.955   514  1741 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.endcord.next/com.discord.main.MainDefault} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-09 20:30:21.956 12713 12713 I Monkey  : Events injected: 1
+12-09 20:30:21.956   514   536 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10195; state: DISABLED
+12-09 20:30:21.956   514   545 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10195; state: ENABLED
+12-09 20:30:21.967   334   334 D Zygote  : Forked child process 12729
+12-09 20:30:21.970   514   545 I ActivityManager: Start proc 12729:com.endcord.next/u0a195 for next-top-activity {com.endcord.next/com.discord.main.MainDefault}
+12-09 20:30:21.974 12713 12713 I Monkey  : ## Network stats: elapsed time=28ms (0ms mobile, 0ms wifi, 28ms not connected)
+12-09 20:30:21.975  1617  1675 I AiAiEcho: Settings changed for uri: content://settings/secure/device_state_rotation_lock
+12-09 20:30:21.975  1617  1938 I AiAiEcho: Predicting[0]: 
+12-09 20:30:21.975  1617  1938 I AiAiEcho: EchoTargets: 
+12-09 20:30:21.975  1617  1938 I AiAiEcho: Filtered by AiAi flag check: 
+12-09 20:30:21.976  1617  1938 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-09 20:30:21.976  1617  1938 I AiAiEcho: Predicting[0]: 
+12-09 20:30:21.976  1617  1938 I AiAiEcho: EchoTargets: 
+12-09 20:30:21.976  1617  1938 I AiAiEcho: Filtered by AiAi flag check: 
+12-09 20:30:21.976  1617  1938 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-09 20:30:21.977  1617  1938 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-09 20:30:21.977  1617  1938 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-09 20:30:21.978   842   842 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-09 20:30:21.978   398   398 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-09 20:30:21.990 12713 12713 I app_process: System.exit called, status: 0
+12-09 20:30:21.990 12713 12713 I AndroidRuntime: VM exiting with result code 0.
+12-09 20:30:21.991 12729 12729 I om.endcord.next: Using CollectorTypeCC GC.
+12-09 20:30:21.992 12729 12729 W om.endcord.next: Unexpected CPU variant for x86: x86_64.
+12-09 20:30:21.992 12729 12729 W om.endcord.next: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-09 20:30:21.994 12729 12729 E om.endcord.next: Not starting debugger since process cannot load the jdwp agent.
+12-09 20:30:22.016   514   533 V WindowManager: Sent Transition #20 createdAt=12-09 20:30:21.946 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=15 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.endcord.next/com.discord.main.MainDefault } baseActivity=ComponentInfo{com.endcord.next/com.discord.main.MainActivity} topActivity=ComponentInfo{com.endcord.next/com.discord.main.MainActivity} origActivity=ComponentInfo{com.endcord.next/com.discord.main.MainDefault} realActivity=ComponentInfo{com.endcord.next/com.discord.main.MainActivity} numActivities=1 lastActiveTime=1212103 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{2ded4f Task{cd6ae5f #15 type=standard A=10195:com.endcord.next}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{bf64cdc com.discord.main.MainDefault} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-09 20:30:22.016   514   533 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-09 20:30:22.016   514   533 V WindowManager:     info={id=20 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{2ded4f Task{cd6ae5f #15 type=standard A=10195:com.endcord.next}}} m=OPEN f=NONE leash=Surface(name=Task=15)/@0xf92bc29 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{8020b52 Task{b8c23d1 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x5e2f547 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-09 20:30:22.017   842   873 V WindowManagerShell: onTransitionReady android.os.BinderProxy@e4a3503: {id=20 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@76a7a57} m=OPEN f=NONE leash=Surface(name=Task=15)/@0x4288b98 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@fe6c944} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xf5beff1 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-09 20:30:22.017   842   873 V WindowManagerShell: Playing animation for (#20)android.os.BinderProxy@e4a3503@0
+12-09 20:30:22.018   842   873 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@7a2854
+12-09 20:30:22.018   842   873 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@144f3fd
+12-09 20:30:22.018   842   873 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@f6128f2
+12-09 20:30:22.018   842   873 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@4045b43
+12-09 20:30:22.018   842   873 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-09 20:30:22.019   842   873 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@27b75c0
+12-09 20:30:22.019   842   873 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@ef1d2f9
+12-09 20:30:22.019   842   873 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@d4e23e
+12-09 20:30:22.019   842   873 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=20 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@76a7a57} m=OPEN f=NONE leash=Surface(name=Task=15)/@0x4288b98 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@fe6c944} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xf5beff1 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-09 20:30:22.019   842   873 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a1f6012, appThread = android.app.IApplicationThread$Stub$Proxy@e8d93e3, debugName = LauncherToDream }}
+12-09 20:30:22.019   842   873 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@9e951e0, appThread = android.app.IApplicationThread$Stub$Proxy@28a4c99, debugName = QuickstepLaunchHome }}
+12-09 20:30:22.019   842   873 V WindowManagerShell:  Delegate animation for #20 to null
+12-09 20:30:22.019   842   873 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@303efbb
+12-09 20:30:22.019   842   873 V WindowManagerShell: start default transition animation, info = {id=20 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@76a7a57} m=OPEN f=NONE leash=Surface(name=Task=15)/@0x4288b98 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@fe6c944} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xf5beff1 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-09 20:30:22.020   842   873 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@73264f3 animAttr=0x13 type=OPEN isEntrance=false
+12-09 20:30:22.021   842   873 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@8845d4f animAttr=0x12 type=OPEN isEntrance=true
+12-09 20:30:22.021   842   873 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@303efbb
+12-09 20:30:22.032   842   873 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#20)android.os.BinderProxy@e4a3503@0
+12-09 20:30:22.033   842   873 V WindowManagerShell: Track 0 became idle
+12-09 20:30:22.034   842   873 V WindowManagerShell: All active transition animations finished
+12-09 20:30:22.034 12729 12729 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10195; state: ENABLED
+12-09 20:30:22.034 12729 12729 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10195; state: ENABLED
+12-09 20:30:22.035   514   533 V WindowManager: Finish Transition #20: created at 12-09 20:30:21.946 collect-started=0.052ms request-sent=6.948ms started=14.246ms ready=60.085ms sent=64.335ms finished=86.201ms
+12-09 20:30:22.036 12729 12729 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-09 20:30:22.036 12729 12729 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-09 20:30:22.037 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/base.dm': No such file or directory
+12-09 20:30:22.037 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/base.dm': No such file or directory
+12-09 20:30:22.039 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.en.dm': No such file or directory
+12-09 20:30:22.039 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.en.dm': No such file or directory
+12-09 20:30:22.039 12729 12729 W om.endcord.next: Entry not found
+12-09 20:30:22.039 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.x86_64.dm': No such file or directory
+12-09 20:30:22.039 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.x86_64.dm': No such file or directory
+12-09 20:30:22.039 12729 12729 W om.endcord.next: Entry not found
+12-09 20:30:22.039 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.xxhdpi.dm': No such file or directory
+12-09 20:30:22.039 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.xxhdpi.dm': No such file or directory
+12-09 20:30:22.040 12729 12729 W om.endcord.next: Entry not found
+12-09 20:30:22.040 12729 12729 D nativeloader: Configuring clns-6 for other apk /data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/base.apk:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.en.apk:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.x86_64.apk:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.xxhdpi.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/lib/x86_64:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/base.apk!/lib/x86_64:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.en.apk!/lib/x86_64:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.x86_64.apk!/lib/x86_64:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.xxhdpi.apk!/lib/x86_64, permitted_p
+12-09 20:30:22.044 12729 12729 I LSPatch-MetaLoader: Bootstrap loader from embedment
+12-09 20:30:22.069 12729 12729 D LSPatch-MetaLoader: Resource path: file:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/base.apk!/assets/lspatch/so/x86_64/liblspatch.so
+12-09 20:30:22.088 12729 12729 I LSPatch : Use manager: false
+12-09 20:30:22.088 12729 12729 I LSPatch : Signature bypass level: 0
+12-09 20:30:22.177 12729 12729 I LSPatch : hooked app initialized: android.app.LoadedApk@4b31966
+12-09 20:30:22.179 12729 12729 D LSPatch : Initialize service client
+12-09 20:30:22.246 12729 12729 D LSPatch : Processing /data/misc/profiles/cur/0/com.endcord.next/config.xxhdpi.split.prof
+12-09 20:30:22.246 12729 12729 D LSPatch : Skip profile /data/misc/profiles/cur/0/com.endcord.next/config.xxhdpi.split.prof
+12-09 20:30:22.246 12729 12729 D LSPatch : Processing /data/misc/profiles/cur/0/com.endcord.next/config.x86_64.split.prof
+12-09 20:30:22.246 12729 12729 D LSPatch : Skip profile /data/misc/profiles/cur/0/com.endcord.next/config.x86_64.split.prof
+12-09 20:30:22.246 12729 12729 D LSPatch : Processing /data/misc/profiles/cur/0/com.endcord.next/config.en.split.prof
+12-09 20:30:22.246 12729 12729 D LSPatch : Skip profile /data/misc/profiles/cur/0/com.endcord.next/config.en.split.prof
+12-09 20:30:22.246 12729 12729 D LSPatch : Processing /data/misc/profiles/cur/0/com.endcord.next/primary.prof
+12-09 20:30:22.246 12729 12729 D LSPatch : Skip profile /data/misc/profiles/cur/0/com.endcord.next/primary.prof
+12-09 20:30:22.248 12729 12729 V VectorDeopter: Skipping deopt for android.app.Instrumentation#newApplication: android.app.Instrumentation.newApplication [class java.lang.ClassLoader, class android.content.Context]
+12-09 20:30:22.252 12729 12729 V VectorLegacyBridge: Loading legacy module com.endcord.xposed from /data/user/0/com.endcord.next/cache/lspatch/com.endcord.xposed/3051399171.apk
+12-09 20:30:22.303 12729 12729 W om.endcord.next: Unsupported class loader
+12-09 20:30:22.306 12729 12729 V VectorLegacyBridge:   Loading class io.github.revenge.xposed.Main
+12-09 20:30:22.345 12729 12729 I LSPatch : Load modules
+12-09 20:30:22.345 12729 12729 I LSPatch : Modules initialized
+12-09 20:30:22.346 12729 12729 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-09 20:30:22.346 12729 12729 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-09 20:30:22.433 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.en.dm': No such file or directory
+12-09 20:30:22.433 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.en.dm': No such file or directory
+12-09 20:30:22.433 12729 12729 W om.endcord.next: Entry not found
+12-09 20:30:22.434 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.x86_64.dm': No such file or directory
+12-09 20:30:22.434 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.x86_64.dm': No such file or directory
+12-09 20:30:22.434 12729 12729 W om.endcord.next: Entry not found
+12-09 20:30:22.434 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.xxhdpi.dm': No such file or directory
+12-09 20:30:22.434 12729 12729 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.xxhdpi.dm': No such file or directory
+12-09 20:30:22.434 12729 12729 W om.endcord.next: Entry not found
+12-09 20:30:22.435 12729 12729 D nativeloader: Configuring clns-7 for other apk /data/user/0/com.endcord.next/cache/lspatch/origin/2883880183.apk:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.en.apk:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.x86_64.apk:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.xxhdpi.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/lib/x86_64:/data/user/0/com.endcord.next/cache/lspatch/origin/2883880183.apk!/lib/x86_64:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.en.apk!/lib/x86_64:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.x86_64.apk!/lib/x86_64:/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.xxhdpi.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.endco
+12-09 20:30:22.479 12729 12729 I EndcordXposed: discordVersionRetriever - Discord loaded with version: 357.13
+12-09 20:30:22.496 12729 12729 I EndcordXposed: revengeBundleManifest - Using module bundle manifest...
+12-09 20:30:22.500 12729 12729 I EndcordXposed: recoveryCompanion - Crash count: 1
+12-09 20:30:22.501 12729 12729 W EndcordXposed: discordDevSupport - This Discord build doesn't include React Native's dev support, so LogBox and shake to recover are unavailable
+12-09 20:30:22.506 12729 12729 I EndcordXposed: fonts - Custom fonts are drawn through cj.a.a
+12-09 20:30:22.509 12729 12729 I EndcordXposed: pluginStates - Loaded plugin states for 0 plugins
+12-09 20:30:22.525 12729 12729 I EndcordXposed: plugins - Started plugin: revenge.api
+12-09 20:30:22.525 12729 12729 I EndcordXposed: plugins - Started plugin: discord
+12-09 20:30:22.526 12729 12729 I EndcordXposed: plugins - Started plugin: revenge.recovery
+12-09 20:30:22.529 12729 12729 I EndcordXposed: plugins - Started plugin: revenge.no-track
+12-09 20:30:22.529 12729 12729 I EndcordXposed: plugins - Skipping disabled plugin: revenge.discord.prevent-ota-updates
+12-09 20:30:22.529 12729 12729 I EndcordXposed: plugins - Skipping disabled plugin: revenge.api.hidden
+12-09 20:30:22.529 12729 12729 I EndcordXposed: plugins - Started plugin: revenge.api.themes
+12-09 20:30:22.529 12729 12729 I EndcordXposed: plugins - Started plugin: revenge.settings
+12-09 20:30:22.530 12729 12729 I EndcordXposed: plugins - Started plugin: revenge.settings.plugins
+12-09 20:30:22.530 12729 12729 I EndcordXposed: plugins - Started plugin: revenge.settings.themes
+12-09 20:30:22.530 12729 12729 I EndcordXposed: plugins - Started plugin: revenge.staff-settings
+12-09 20:30:22.530 12729 12729 I EndcordXposed: plugins - Started plugin: revenge.user-badges
+12-09 20:30:22.531 12729 12729 I EndcordXposed: plugins - Loaded 10 plugins with 0 errors
+12-09 20:30:22.533 12729 12729 I LSPatch : LSPatch bootstrap completed
+12-09 20:30:22.537 12729 12729 V GraphicsEnvironment: Currently set values for:
+12-09 20:30:22.537 12729 12729 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-09 20:30:22.537 12729 12729 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-09 20:30:22.537 12729 12729 V GraphicsEnvironment: ANGLE GameManagerService for com.endcord.next: false
+12-09 20:30:22.537 12729 12729 V GraphicsEnvironment: com.endcord.next is not listed in per-application setting
+12-09 20:30:22.537 12729 12729 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-09 20:30:22.539 12729 12729 I TTIFactory: Application: com.discord.MainApplication
+12-09 20:30:22.542 12729 12729 I EndcordXposed: lifecycleSupport - Hooking launcher activity com.discord.main.MainActivity (onCreate in com.discord.main.MainActivity)
+12-09 20:30:22.543 12729 12729 I EndcordXposed: lifecycleSupport - Got Context
+12-09 20:30:22.545 12729 12729 I EndcordXposed: recoveryCompanion - Last exit was not a crash (reason 10), resetting
+12-09 20:30:22.549 12729 12753 W SoLoader: Initializing SoLoader: 0
+12-09 20:30:22.549 12729 12753 W SoLoader: Recording new base apk path: /data/user/0/com.endcord.next/cache/lspatch/origin/2883880183.apk
+12-09 20:30:22.549 12729 12753 W SoLoader: Previously recorded 0 base apk paths.
+12-09 20:30:22.550 12729 12753 I SoLoader: Preparing SO source: DirectorySoSource[root = /vendor/lib64 flags = 2]
+12-09 20:30:22.551 12729 12753 I SoLoader: Preparing SO source: DirectorySoSource[root = /system/lib64 flags = 2]
+12-09 20:30:22.551 12729 12753 I SoLoader: Preparing SO source: DirectApkSoSource[root = [/data/user/0/com.endcord.next/cache/lspatch/origin/2883880183.apk!/lib/x86_64, /data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.x86_64.apk!/lib/x86_64, /data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.en.apk!/lib/x86_64, /data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.xxhdpi.apk!/lib/x86_64]]
+12-09 20:30:22.567 12729 12729 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10195; state: ENABLED
+12-09 20:30:22.572 12729 12729 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+12-09 20:30:22.577 12729 12729 I FirebaseInitProvider: FirebaseApp initialization successful
+12-09 20:30:22.577 12729 12729 I EndcordXposed: plugin:revenge.no-track - Blocked SentryInitProvider initialization
+12-09 20:30:22.582 12729 12729 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-09 20:30:22.594 12729 12729 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+12-09 20:30:22.594 12729 12729 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-09 20:30:22.599   514  2646 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10195. pid: 12729
+12-09 20:30:22.609 12729 12729 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-09 20:30:22.615 12729 12753 I SoLoader: Preparing SO source: ApplicationSoSource[DirectorySoSource[root = /data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/lib/x86_64 flags = 0]]
+12-09 20:30:22.616 12729 12753 I SoLoader: init finish: 4 SO sources prepared
+12-09 20:30:22.616 12729 12753 W SoLoader: SoLoader initialized: 8
+12-09 20:30:22.628 12729 12774 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-09 20:30:22.646 12729 12765 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10195; state: ENABLED
+12-09 20:30:22.646 12729 12729 I JankStatsAggregator: Jank heuristic multiplier set to 1.0.
+12-09 20:30:22.647 12729 12766 I EndcordXposed: discordVersionRetriever - Running on local commit
+12-09 20:30:22.648 12729 12729 I EndcordXposed: lifecycleSupport - Got Activity
+12-09 20:30:22.653 12729 12751 W System.err: SLF4J(W): No SLF4J providers were found.
+12-09 20:30:22.654 12729 12751 W System.err: SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+12-09 20:30:22.654 12729 12751 W System.err: SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+12-09 20:30:22.659 12729 12729 I JankStatsAggregator: Jank tracking enabled.
+12-09 20:30:22.662 12729 12774 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-09 20:30:22.666 12729 12774 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-09 20:30:22.667 12729 12767 I EndcordXposed: plugin:revenge.no-track - Blocked AppsFlyer tracking
+12-09 20:30:22.680 12729 12729 I JSWatchdogManager: JS Watchdog enabled.
+12-09 20:30:22.682 12729 12799 I JankSessionRecorder: Jank recording started after 21ms, 0 record(s) awaiting delivery.
+12-09 20:30:22.682 12729 12729 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10195; state: DISABLED
+12-09 20:30:22.688 12729 12729 W OpenGLRenderer: Unknown dataspace 0
+12-09 20:30:22.699 12729 12803 I libdiscore: Initializing libdiscore
+12-09 20:30:22.699 12729 12803 I experiment_manager: Loaded experiments from cache
+12-09 20:30:22.706 12729 12804 I AppDatabase: speculative database open skipped: userId was empty.
+12-09 20:30:22.707   514  2639 D CoreBackPreview: Window{3369c10 u0 com.endcord.next/com.discord.main.MainDefault}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2a79f4b, mPriority=-1, mIsAnimationCallback=false}
+12-09 20:30:22.707   514  2639 D CoreBackPreview: Window{3369c10 u0 com.endcord.next/com.discord.main.MainDefault}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2e9dd28, mPriority=0, mIsAnimationCallback=true}
+12-09 20:30:22.707   514   769 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+12-09 20:30:22.718 12729 12807 I EndcordXposed: plugin:revenge.no-track - Blocked Sentry initialization
+12-09 20:30:22.722 12729 12792 I TelemetryRing: TelemetryRing initialized
+12-09 20:30:22.726 12729 12766 I PlayCore: UID: [10195]  PID: [12729] AssetPackStateListenerRegistryV2 : registerListener
+12-09 20:30:22.727 12729 12766 I PlayCore: UID: [10195]  PID: [12729] AssetPackServiceListenerRegistry : registerListener
+12-09 20:30:22.738 12729 12768 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-09 20:30:22.740 12729 12773 D jni_lib_merge: Entering merged library JNI_OnLoad.
+12-09 20:30:22.740 12729 12773 D jni_lib_merge: Preparing 13 pre-merged libs (including stub)
+12-09 20:30:22.740 12729 12773 D jni_lib_merge: Preparing to register libfabricjni_so.  onload_func: 0x70dc7ebbdaa0
+12-09 20:30:22.741 12729 12773 D jni_lib_merge: Preparing to register libreact_devsupportjni_so.  onload_func: 0x70dc7eca2a40
+12-09 20:30:22.741 12729 12773 D jni_lib_merge: Preparing to register libreact_featureflagsjni_so.  onload_func: 0x70dc7ecb9470
+12-09 20:30:22.741 12729 12773 D jni_lib_merge: Preparing to register libreact_newarchdefaults_so.  onload_func: 0x70dc7ecf6330
+12-09 20:30:22.741 12729 12773 D jni_lib_merge: Preparing to register libreact_tracingjni_so.  onload_func: 0x70dc7ee017d0
+12-09 20:30:22.741 12729 12773 D jni_lib_merge: Preparing to register libreactnativeblob_so.  onload_func: 0x70dc7ee06b00
+12-09 20:30:22.741 12729 12773 D jni_lib_merge: Preparing to register libreactnativejni_so.  onload_func: 0x70dc7ee12fb0
+12-09 20:30:22.741 12729 12773 D jni_lib_merge: Preparing to register libreactnativejni_common_so.  onload_func: 0x70dc7ee15e20
+12-09 20:30:22.741 12729 12773 D jni_lib_merge: Preparing to register librninstance_so.  onload_func: 0x70dc7ee3df40
+12-09 20:30:22.741 12729 12773 D jni_lib_merge: Preparing to register libturbomodulejsijni_so.  onload_func: 0x70dc7eeeeac0
+12-09 20:30:22.741 12729 12773 D jni_lib_merge: Preparing to register libuimanagerjni_so.  onload_func: 0x70dc7eef5a20
+12-09 20:30:22.741 12729 12773 D jni_lib_merge: Preparing to register libyoga_so.  onload_func: 0x70dc7eefd120
+12-09 20:30:22.741 12729 12773 D jni_lib_merge: About to register 12 actual methods.
+12-09 20:30:22.744 12729 12773 D jni_lib_merge: Entering merged library JNI_OnLoad.
+12-09 20:30:22.744 12729 12773 D jni_lib_merge: Preparing 13 pre-merged libs (including stub)
+12-09 20:30:22.744 12729 12773 D jni_lib_merge: Preparing to register libfabricjni_so.  onload_func: 0x70dc7ebbdaa0
+12-09 20:30:22.744 12729 12773 D jni_lib_merge: Preparing to register libreact_devsupportjni_so.  onload_func: 0x70dc7eca2a40
+12-09 20:30:22.744 12729 12773 D jni_lib_merge: Preparing to register libreact_featureflagsjni_so.  onload_func: 0x70dc7ecb9470
+12-09 20:30:22.744 12729 12773 D jni_lib_merge: Preparing to register libreact_newarchdefaults_so.  onload_func: 0x70dc7ecf6330
+12-09 20:30:22.744 12729 12773 D jni_lib_merge: Preparing to register libreact_tracingjni_so.  onload_func: 0x70dc7ee017d0
+12-09 20:30:22.744 12729 12773 D jni_lib_merge: Preparing to register libreactnativeblob_so.  onload_func: 0x70dc7ee06b00
+12-09 20:30:22.744 12729 12773 D jni_lib_merge: Preparing to register libreactnativejni_so.  onload_func: 0x70dc7ee12fb0
+12-09 20:30:22.744 12729 12773 D jni_lib_merge: Preparing to register libreactnativejni_common_so.  onload_func: 0x70dc7ee15e20
+12-09 20:30:22.744 12729 12773 D jni_lib_merge: Preparing to register librninstance_so.  onload_func: 0x70dc7ee3df40
+12-09 20:30:22.744 12729 12773 D jni_lib_merge: Preparing to register libturbomodulejsijni_so.  onload_func: 0x70dc7eeeeac0
+12-09 20:30:22.745 12729 12773 D jni_lib_merge: Preparing to register libuimanagerjni_so.  onload_func: 0x70dc7eef5a20
+12-09 20:30:22.745 12729 12773 D jni_lib_merge: Preparing to register libyoga_so.  onload_func: 0x70dc7eefd120
+12-09 20:30:22.745 12729 12773 D jni_lib_merge: About to register 12 actual methods.
+12-09 20:30:22.747 12729 12766 I PlayAssetDelivery: Fetching fonts Asset
+12-09 20:30:22.748 12729 12766 I SentryBreadcrumb: FGS guard evaluated: allowed - allowed_top
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Entering merged library JNI_OnLoad.
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing 13 pre-merged libs (including stub)
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing to register libfabricjni_so.  onload_func: 0x70dc7ebbdaa0
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing to register libreact_devsupportjni_so.  onload_func: 0x70dc7eca2a40
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing to register libreact_featureflagsjni_so.  onload_func: 0x70dc7ecb9470
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing to register libreact_newarchdefaults_so.  onload_func: 0x70dc7ecf6330
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing to register libreact_tracingjni_so.  onload_func: 0x70dc7ee017d0
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing to register libreactnativeblob_so.  onload_func: 0x70dc7ee06b00
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing to register libreactnativejni_so.  onload_func: 0x70dc7ee12fb0
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing to register libreactnativejni_common_so.  onload_func: 0x70dc7ee15e20
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing to register librninstance_so.  onload_func: 0x70dc7ee3df40
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing to register libturbomodulejsijni_so.  onload_func: 0x70dc7eeeeac0
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing to register libuimanagerjni_so.  onload_func: 0x70dc7eef5a20
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: Preparing to register libyoga_so.  onload_func: 0x70dc7eefd120
+12-09 20:30:22.750 12729 12773 D jni_lib_merge: About to register 12 actual methods.
+12-09 20:30:22.750 12729 12766 I PlayAssetDelivery: Starting fetch for fonts
+12-09 20:30:22.752 12729 12766 I PlayCore: UID: [10195]  PID: [12729] AssetPackServiceImpl : startDownload([fonts])
+12-09 20:30:22.752 12729 12818 I PlayCore: UID: [10195]  PID: [12729] AssetPackServiceImpl : syncPacks
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Entering merged library JNI_OnLoad.
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing 13 pre-merged libs (including stub)
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing to register libfabricjni_so.  onload_func: 0x70dc7ebbdaa0
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing to register libreact_devsupportjni_so.  onload_func: 0x70dc7eca2a40
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing to register libreact_featureflagsjni_so.  onload_func: 0x70dc7ecb9470
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing to register libreact_newarchdefaults_so.  onload_func: 0x70dc7ecf6330
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing to register libreact_tracingjni_so.  onload_func: 0x70dc7ee017d0
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing to register libreactnativeblob_so.  onload_func: 0x70dc7ee06b00
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing to register libreactnativejni_so.  onload_func: 0x70dc7ee12fb0
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing to register libreactnativejni_common_so.  onload_func: 0x70dc7ee15e20
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing to register librninstance_so.  onload_func: 0x70dc7ee3df40
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing to register libturbomodulejsijni_so.  onload_func: 0x70dc7eeeeac0
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing to register libuimanagerjni_so.  onload_func: 0x70dc7eef5a20
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: Preparing to register libyoga_so.  onload_func: 0x70dc7eefd120
+12-09 20:30:22.752 12729 12773 D jni_lib_merge: About to register 12 actual methods.
+12-09 20:30:22.758 12729 12819 I PlayCore: UID: [10195]  PID: [12729] AssetPackServiceImpl : Initiate binding to the service.
+12-09 20:30:22.758   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-09 20:30:22.759   514  2646 W ActivityManager: Unable to start service Intent { act=com.google.android.play.core.assetmoduleservice.BIND_ASSET_MODULE_SERVICE pkg=com.android.vending } U=0: not found
+12-09 20:30:22.759 12729 12768 I Gralloc4: mapper 4.x is not supported
+12-09 20:30:22.962     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-09 20:30:22.759 12729 12819 I PlayCore: UID: [10195]  PID: [12729] AssetPackServiceImpl : Failed to bind to the service.
+12-09 20:30:22.760 12729 12819 I PlayCore: UID: [10195]  PID: [12729] AssetPackServiceImpl : Already connected to the service.
+12-09 20:30:22.763 12729 12819 I PlayCore: UID: [10195]  PID: [12729] AssetPackServiceImpl : Initiate binding to the service.
+12-09 20:30:22.764   514  2646 W ActivityManager: Unable to start service Intent { act=com.google.android.play.core.assetmoduleservice.BIND_ASSET_MODULE_SERVICE pkg=com.android.vending } U=0: not found
+12-09 20:30:22.781 12729 12819 I PlayCore: UID: [10195]  PID: [12729] AssetPackServiceImpl : Failed to bind to the service.
+12-09 20:30:22.803 12729 12773 D jni_lib_merge: Entering merged library JNI_OnLoad.
+12-09 20:30:22.803 12729 12773 D jni_lib_merge: Preparing 4 pre-merged libs (including stub)
+12-09 20:30:22.803 12729 12773 D jni_lib_merge: Preparing to register libhermes_executor_so.  onload_func: 0x70dc7985b210
+12-09 20:30:22.803 12729 12773 D jni_lib_merge: Preparing to register libhermesinstancejni_so.  onload_func: 0x70dc79862b60
+12-09 20:30:22.803 12729 12773 D jni_lib_merge: Preparing to register libjsijniprofiler_so.  onload_func: 0x70dc798633a0
+12-09 20:30:22.803 12729 12773 D jni_lib_merge: About to register 3 actual methods.
+12-09 20:30:22.807 12729 12818 W PlayCore: UID: [10195]  PID: [12729] AssetPackManager : Could not sync active asset packs. am.g: Failed to bind to the service.
+12-09 20:30:22.807 12729 12808 I riveOnLoad: Loading rive C++ library...
+12-09 20:30:22.833 12729 12808 I riveOnLoad: Successfully loaded rive C++ library!
+12-09 20:30:22.866 12729 12826 D TrafficStats: tagSocket(122) with statsTag=0xffffffff, statsUid=-1
+12-09 20:30:22.873 12729 12824 I HttpFlagsLoader: Unable to resolve the HTTP flags file provider package. This is expected if the host system is not set up to provide HTTP flags.
+12-09 20:30:22.888 12729 12824 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-09 20:30:22.888 12729 12824 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-09 20:30:22.894 12729 12824 I DynamiteModule: Considering local module com.google.android.gms.cronet_dynamite:0 and remote module com.google.android.gms.cronet_dynamite:2411
+12-09 20:30:22.894 12729 12824 I DynamiteModule: Selected remote version of com.google.android.gms.cronet_dynamite, version >= 2411
+12-09 20:30:22.894 12729 12824 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+12-09 20:30:22.907 12729 12824 I EndcordXposed: lifecycleSupport - Got Context
+12-09 20:30:22.909 12729 12824 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
+12-09 20:30:22.909 12729 12824 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
+12-09 20:30:22.912 12729 12824 I EndcordXposed: lifecycleSupport - Got Context
+12-09 20:30:22.915 12729 12824 I EndcordXposed: lifecycleSupport - Got Context
+12-09 20:30:22.915 12729 12824 I EndcordXposed: lifecycleSupport - Got Context
+12-09 20:30:22.923 12729 12824 W CronetEngine.Builder: The implementation version is lower than the API version. Calls to methods added in API 25 and newer will likely have no effect.
+12-09 20:30:22.927 12729 12824 D nativeloader: Configuring clns-8 for other apk . target_sdk_version=36, uses_libraries=ALL, library_path=/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk!/lib/x86_64:/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+12-09 20:30:22.931 12729 12824 I cr_CronetLibraryLoader: Cronet version: 113.0.5672.51, arch: x86_64
+12-09 20:30:22.947   514  2646 D ConnectivityService: requestNetwork for uid/pid:10195/12729 activeRequest: null callbackRequest: 186 [NetworkRequest [ REQUEST id=187, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10195 RequestorUid: 10195 RequestorPkg: com.endcord.next UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-09 20:30:22.950   514   769 D ConnectivityService: NetReassign [187 : null → 100] [c 1] [a 0] [i 1]
+12-09 20:30:22.950   514   762 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=187, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10195 RequestorUid: 10195 RequestorPkg: com.endcord.next UnderlyingNetworks: Null] ]
+12-09 20:30:22.950   514   762 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=187, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10195 RequestorUid: 10195 RequestorPkg: com.endcord.next UnderlyingNetworks: Null] ]
+12-09 20:30:22.951   514   762 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=187, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10195 RequestorUid: 10195 RequestorPkg: com.endcord.next UnderlyingNetworks: Null] ]
+12-09 20:30:22.951   514   762 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=187, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10195 RequestorUid: 10195 RequestorPkg: com.endcord.next UnderlyingNetworks: Null] ]
+12-09 20:30:22.955   514   769 D ConnectivityService: NetReassign [no changes] [c 0] [a 1] [i 1]
+12-09 20:30:22.988   514   533 W ziparchive: Unable to open '/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/base.dm': No such file or directory
+12-09 20:30:22.991   514   533 I ActivityTaskManager: Displayed com.endcord.next/com.discord.main.MainDefault for user 0: +1s43ms
+12-09 20:30:22.991 12729 12729 W unknown:BridgelessReact: ReactHost{0}.startSurface(surfaceId = 0): Schedule
+12-09 20:30:22.991 12729 12729 W unknown:BridgelessReact: ReactHost{0}.attachSurface(surfaceId = 0)
+12-09 20:30:22.992 12729 12840 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask()
+12-09 20:30:22.992 12729 12840 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Start
+12-09 20:30:22.993 12729 12840 W unknown:BridgelessReact: ReactHost{0}.getJSBundleLoader()
+12-09 20:30:22.993 12729 12840 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Creating BridgelessReactContext
+12-09 20:30:22.993 12729 12840 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Creating ReactInstance
+12-09 20:30:22.998  1095  1141 I ImeTracker: com.google.android.apps.nexuslauncher:9d521e2e: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-09 20:30:22.998  1095  2118 D OneSearchSuggestProvider: Shut down the binder channel
+12-09 20:30:22.999  1095  7639 I IPCThreadState: oneway function results for code 2 on binder at 0x70dd4c8ff220 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-09 20:30:23.002   514  2104 I ImeTracker: com.google.android.apps.nexuslauncher:9d521e2e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-09 20:30:23.014 12729 12729 W unknown:BridgelessReact: ReactHost{0}.onHostResume(activity)
+12-09 20:30:23.014 12729 12729 W unknown:BridgelessReact: ReactHost{0}.ReactContext.onHostResume()
+12-09 20:30:23.014 12729 12729 I ActivityDelegate: Initializing async dispatcher for ActivityDelegate, 0 queued tasks
+12-09 20:30:23.020  1754  2651 W SearchServiceCore: Abort, client detached.
+12-09 20:30:23.020  1754  8830 I PBSessionCacheImpl: Deleted sessionId[7715970427530049] from persistence.
+12-09 20:30:23.023 12729 12729 D SplashScreenView: Building from parcel drawable: android.graphics.drawable.BitmapDrawable@639f4e6
+12-09 20:30:23.034 12729 12729 D SplashScreenView: Build android.window.SplashScreenView{225367d V.E...... ......ID 0,0-0,0}
+12-09 20:30:23.034 12729 12729 D SplashScreenView: Icon: view: p.z{2207972 V.ED..... ......I. 0,0-0,0 #10204f0 android:id/splashscreen_icon_view} drawable: android.graphics.drawable.BitmapDrawable@639f4e6 size: 192
+12-09 20:30:23.034 12729 12729 D SplashScreenView: Branding: view: android.view.View{d00a1c3 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-09 20:30:23.036   514   591 D CompatibilityChangeReporter: Compat change id reported: 214016041; UID 10195; state: ENABLED
+12-09 20:30:23.036   514   591 I ImeTracker: com.endcord.next:11c1e7de: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-09 20:30:23.036   514   591 I ImeTracker: com.endcord.next:11c1e7de: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-09 20:30:23.042  1529  1529 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+12-09 20:30:23.046 12729 12729 D SplashScreenView: remove starting view
+12-09 20:30:23.048  1529  1529 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-09 20:30:23.048  1529  1529 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.endcord.next fieldId=0 fieldName=null extras=null}, false)
+12-09 20:30:23.048  1529  1529 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-09 20:30:23.049  1529  1529 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-09 20:30:23.057 12729 12840 I EndcordXposed: revengeBridgeSupport - Captured ReactInstance for RevengeBridge
+12-09 20:30:23.058 12729 12840 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Loading JS Bundle
+12-09 20:30:23.058 12729 12840 D EndcordXposed: scriptLoader - Received call to loadScriptFromAssets: assets://index.android.bundle (sync: true)
+12-09 20:30:23.058 12729 12842 W unknown:b: Fresco has already been initialized! `Fresco.initialize(...)` should only be called 1 single time to avoid memory leaks!
+12-09 20:30:23.058 12729 12842 W unknown:j: ImagePipelineFactory has already been initialized! `ImagePipelineFactory.initialize(...)` should only be called once to avoid unexpected behavior.
+12-09 20:30:23.059 12729 12840 I EndcordXposed: scriptLoader - Running Endcord custom scripts...
+12-09 20:30:23.063   514  1741 W InputManager-JNI: Input channel object 'c9bdb98 Splash Screen com.endcord.next (client)' was disposed without first being removed with the input manager!
+12-09 20:30:23.084   842   902 D EGL_emulation: app_time_stats: avg=328.24ms min=12.73ms max=1001.43ms count=4
+12-09 20:30:23.140 12729 12840 I EndcordXposed: scriptLoader - Loading downloaded bundle: /data/user/0/com.endcord.next/cache/revenge/bundle.js
+12-09 20:30:23.167 12729 12840 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): DevSupportManager.onNewReactContextCreated()
+12-09 20:30:23.167 12729 12840 W unknown:BridgelessReact: ReactHost{0}.startSurface(surfaceId = 0): Execute
+12-09 20:30:23.167 12729 12729 W unknown:BridgelessReact: ReactHost{0}.ReactContext.onHostResume()
+12-09 20:30:23.169   514  1741 W ActivityManager: Receiver with filter android.content.IntentFilter@140c4cd already registered for pid 12729, callerPackage is com.endcord.next
+12-09 20:30:23.170 12729 12729 E unknown:ReactNative: no activity to register receiver
+12-09 20:30:23.171 12729 12729 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Executing ReactInstanceEventListeners
+12-09 20:30:23.184  5258  5286 I FontLog : Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-09 20:30:23.184  5258  5286 I FontLog : Query [emojicompat-emoji-font] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-09 20:30:23.186  5258  5286 I FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-09 20:30:23.187  5258  5286 I FontLog : Pulling font file for id = 12, cache size = 5 [CONTEXT service_id=132 ]
+12-09 20:30:23.192  5258  5286 I FontLog : Pulling font file for id = 12, cache size = 5 [CONTEXT service_id=132 ]
+12-09 20:30:23.266 12729 12841 W unknown:AppStateModule: initial isAppForegroundedByMemoryState = true, reactContext.lifecycleState = RESUMED
+12-09 20:30:23.270 12729 12842 I WebViewFactory: Loading com.google.android.webview version 113.0.5672.136 (code 567263637)
+12-09 20:30:23.271 12729 12842 W ziparchive: Unable to open '/data/app/~~01dVIqLJN1hWz76RZL3AGA==/com.google.android.trichromelibrary_567263637-MJ6K4GSxD0jjMJZwBi40kw==/TrichromeLibrary.dm': No such file or directory
+12-09 20:30:23.271 12729 12842 W ziparchive: Unable to open '/data/app/~~01dVIqLJN1hWz76RZL3AGA==/com.google.android.trichromelibrary_567263637-MJ6K4GSxD0jjMJZwBi40kw==/TrichromeLibrary.dm': No such file or directory
+12-09 20:30:23.271 12729 12842 W om.endcord.next: Entry not found
+12-09 20:30:23.272 12729 12842 D nativeloader: Configuring clns-9 for other apk /data/app/~~01dVIqLJN1hWz76RZL3AGA==/com.google.android.trichromelibrary_567263637-MJ6K4GSxD0jjMJZwBi40kw==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~Osd9XKSm-p4aHc917fHBRQ==/com.google.android.webview-Mi5tqBxpwm-22UTl9T29Mw==/lib/x86_64:/data/app/~~Osd9XKSm-p4aHc917fHBRQ==/com.google.android.webview-Mi5tqBxpwm-22UTl9T29Mw==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~01dVIqLJN1hWz76RZL3AGA==/com.google.android.trichromelibrary_567263637-MJ6K4GSxD0jjMJZwBi40kw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-09 20:30:23.275 12729 12842 D nativeloader: Configuring clns-10 for other apk /data/app/~~Osd9XKSm-p4aHc917fHBRQ==/com.google.android.webview-Mi5tqBxpwm-22UTl9T29Mw==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~Osd9XKSm-p4aHc917fHBRQ==/com.google.android.webview-Mi5tqBxpwm-22UTl9T29Mw==/lib/x86_64:/data/app/~~Osd9XKSm-p4aHc917fHBRQ==/com.google.android.webview-Mi5tqBxpwm-22UTl9T29Mw==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~01dVIqLJN1hWz76RZL3AGA==/com.google.android.trichromelibrary_567263637-MJ6K4GSxD0jjMJZwBi40kw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-09 20:30:23.291 12729 12842 I cr_WVCFactoryProvider: Loaded version=113.0.5672.136 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-09 20:30:23.297 12729 12861 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.endcord.next/app_webview/variations_seed_new"
+12-09 20:30:23.298 12729 12842 I cr_LibraryLoader: Successfully loaded native library
+12-09 20:30:23.298 12729 12842 I cr_CachingUmaRecorder: Flushed 8 samples from 8 histograms.
+12-09 20:30:23.303 12729 12841 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10195; state: ENABLED
+12-09 20:30:23.308   333 12865 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10195 0}
+12-09 20:30:23.309   333 12866 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-09 20:30:23.309   333 12866 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x727d21c51b30
+12-09 20:30:23.309   333 12866 I resolv  : doQuery: rcode=0, ancount=0, return value=98
+12-09 20:30:23.311   333 12867 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-09 20:30:23.311   333 12867 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x727d21c56e70
+12-09 20:30:23.311   333 12867 I resolv  : doQuery: rcode=0, ancount=5, return value=116
+12-09 20:30:23.312 12729 12864 D TrafficStats: tagSocket(177) with statsTag=0xffffffff, statsUid=-1
+12-09 20:30:23.328 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.reactnativekeyboardcontroller.OverKeyboardViewManager
+12-09 20:30:23.329 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class r20.a
+12-09 20:30:23.330 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.reactnativekeyboardcontroller.KeyboardToolbarGroupViewManager
+12-09 20:30:23.330 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.uimanager.j
+12-09 20:30:23.330 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.sticker_picker.react.StickerPickerRowViewManager
+12-09 20:30:23.330 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.thumbhash.ImageWithThumbhashPlaceholderViewManager
+12-09 20:30:23.331 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.react_gesture_handler.accessibility_focus.AccessibilityFocusViewManager
+12-09 20:30:23.331 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ScreenContainerViewManager
+12-09 20:30:23.331 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.reactnativecommunity.webview.RNCWebViewTargetManager
+12-09 20:30:23.331 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.react_gesture_handler.passthrough_touch.PassthroughTouchViewManager
+12-09 20:30:23.332 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.blur.BlurViewManager
+12-09 20:30:23.332 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.th3rdwave.safeareacontext.SafeAreaViewManager
+12-09 20:30:23.333 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class i40.o
+12-09 20:30:23.335 12729 12826 D TrafficStats: tagSocket(122) with statsTag=0xffffffff, statsUid=-1
+12-09 20:30:23.339 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.view.ScreenViewManagerOverride
+12-09 20:30:23.340 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.reanimated.view.REASharedTransitionBoundaryManager
+12-09 20:30:23.340 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.mdjstack.plaintext.PlainTextViewManager
+12-09 20:30:23.340 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.stack.header.config.StackHeaderConfigViewManager
+12-09 20:30:23.340 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class io.sentry.react.RNSentryOnDrawReporterManager
+12-09 20:30:23.341 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.zoom_layout.ZoomLayoutViewManager
+12-09 20:30:23.341 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.th3rdwave.safeareacontext.SafeAreaProviderManager
+12-09 20:30:23.341 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.SearchBarManager
+12-09 20:30:23.341 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.chat.messagemanager.MessageViewManagers$MessageViewManager
+12-09 20:30:23.341 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.tabs.host.TabsHostViewManager
+12-09 20:30:23.342 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.image.fast_image.react.FastImageViewManager
+12-09 20:30:23.342 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.rive.RiveViewManager
+12-09 20:30:23.342 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ScreenStackHeaderConfigViewManager
+12-09 20:30:23.342 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.chat.presentation.message.view.botuikit.react.TextDisplayComponentViewManager
+12-09 20:30:23.342 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.stack.host.StackHostViewManager
+12-09 20:30:23.343 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.reactnativecommunity.webview.RNCWebViewManager
+12-09 20:30:23.343 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ScreenStackHeaderSubviewManager
+12-09 20:30:23.343 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.clip.ClipViewManager
+12-09 20:30:23.344 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class io.sentry.react.replay.RNSentryReplayMaskManager
+12-09 20:30:23.344 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.modals.formsheet.FormSheetHostViewManager
+12-09 20:30:23.344 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.reactnativekeyboardcontroller.KeyboardBackgroundViewManager
+12-09 20:30:23.344 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.chat.presentation.message.view.botuikit.react.SelectActionComponentViewManager
+12-09 20:30:23.344 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ScreenFooterManager
+12-09 20:30:23.344 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.emoji_picker.react.EmojiPickerViewManager
+12-09 20:30:23.345 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.reactnativecommunity.slider.ReactSliderManager
+12-09 20:30:23.345 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.chat.presentation.root.ChatViewManager
+12-09 20:30:23.345 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class io.sentry.react.replay.RNSentryReplayUnmaskManager
+12-09 20:30:23.345 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ModalScreenViewManager
+12-09 20:30:23.345 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.core.LocalImageThumbnailViewManager
+12-09 20:30:23.346 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.reactnativekeyboardcontroller.KeyboardGestureAreaViewManager
+12-09 20:30:23.346 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.tti_measurement_view.TTIMeasurementViewManager
+12-09 20:30:23.346 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.portals.from_native.PortalFromNativeModule$ViewManager
+12-09 20:30:23.346 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.safearea.SafeAreaViewManager
+12-09 20:30:23.346 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.view.ReactViewManagerOverride
+12-09 20:30:23.346 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.portals.from_js.PortalFromJsViewManager
+12-09 20:30:23.347 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.view.ScreenStackViewManagerOverride
+12-09 20:30:23.347 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.airbnb.android.react.lottie.LottieAnimationViewManager
+12-09 20:30:23.347 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.media_playback.react.MediaPlaybackViewManager
+12-09 20:30:23.347 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.react_gesture_handler.DiscordGestureHandlerRootViewManager
+12-09 20:30:23.347 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.blur.BlurViewTargetManager
+12-09 20:30:23.348 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class java.com.reactnativekeyboardcontroller.ClippingScrollViewDecoratorViewManager
+12-09 20:30:23.348 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.henninghall.date_picker.DatePickerManager
+12-09 20:30:23.348 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.stack.header.subview.StackHeaderSubviewViewManager
+12-09 20:30:23.348 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.chat.messagemanager.MessageViewManagers$SystemMessageViewManager
+12-09 20:30:23.348 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.emoji_picker.react.EmojiPickerRowViewManager
+12-09 20:30:23.348 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.reactnativekeyboardcontroller.KeyboardControllerViewManager
+12-09 20:30:23.349 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.rnlineargradient.LinearGradientManager
+12-09 20:30:23.349 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.scrollviewmarker.ScrollViewMarkerViewManager
+12-09 20:30:23.349 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class org.reactnative.maskedview.RNCMaskedViewManager
+12-09 20:30:23.349 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.qr.scanner.QRScannerViewManager
+12-09 20:30:23.349 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.modals.formsheet.FormSheetContentWrapperViewManager
+12-09 20:30:23.349 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ScreenContentWrapperManager
+12-09 20:30:23.349 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.view.ReactScrollViewManagerOverride
+12-09 20:30:23.350 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.chat.presentation.list.ChatListViewManager
+12-09 20:30:23.351 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.media.engine.video.VideoStreamViewManager
+12-09 20:30:23.351 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.fastest_list.react.FastestListViewManager
+12-09 20:30:23.351 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class ie.a
+12-09 20:30:23.351 12729 12841 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10195; state: ENABLED
+12-09 20:30:23.352 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.brentvatne.exoplayer.ReactExoplayerViewManager
+12-09 20:30:23.353 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.chat.messagemanager.MessageViewManagers$AutoModerationSystemMessageViewManager
+12-09 20:30:23.353 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.stack.screen.StackScreenViewManager
+12-09 20:30:23.353 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.chat.input.ChatInputViewManager
+12-09 20:30:23.354 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.sticker.react.StickerViewManagerLottie
+12-09 20:30:23.354 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.tabs.screen.TabsScreenViewManager
+12-09 20:30:23.354 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.media.engine.voice_level.LiveVoiceLevelViewManager
+12-09 20:30:23.354 12729 12841 W unknown:ReactNative: The ReactPackage called: `b` is returning null for getViewManagerNames(). This is violating the signature of the method. That method should be updated to return an empty collection.
+12-09 20:30:23.387 12729 12757 E EndcordXposed: revengeUpdater - Failed to download script
+12-09 20:30:23.387 12729 12757 E EndcordXposed: java.lang.SecurityException: The release is older than one already accepted
+12-09 20:30:23.387 12729 12757 E EndcordXposed: 	at io.github.revenge.xposed.tweaks.RevengeUpdater.fetchRelease(RevengeUpdater.kt:275)
+12-09 20:30:23.387 12729 12757 E EndcordXposed: 	at io.github.revenge.xposed.tweaks.RevengeUpdater.access$fetchRelease(RevengeUpdater.kt:54)
+12-09 20:30:23.387 12729 12757 E EndcordXposed: 	at io.github.revenge.xposed.tweaks.RevengeUpdater$fetchRelease$1.invokeSuspend(Unknown Source:15)
+12-09 20:30:23.387 12729 12757 E EndcordXposed: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-09 20:30:23.387 12729 12757 E EndcordXposed: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+12-09 20:30:23.387 12729 12757 E EndcordXposed: 	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)
+12-09 20:30:23.387 12729 12757 E EndcordXposed: 	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+12-09 20:30:23.387 12729 12757 E EndcordXposed: 	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)
+12-09 20:30:23.387 12729 12757 E EndcordXposed: 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:798)
+12-09 20:30:23.387 12729 12757 E EndcordXposed: 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)
+12-09 20:30:23.387 12729 12757 E EndcordXposed: 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)
+12-09 20:30:23.390 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.view.ReactViewManager
+12-09 20:30:23.395 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$DefsViewManager
+12-09 20:30:23.396 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.j2
+12-09 20:30:23.396 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$FeMergeManager
+12-09 20:30:23.397 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.safeareaview.ReactSafeAreaViewManager
+12-09 20:30:23.398 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.gesturehandler.react.RNGestureHandlerDetectorViewManager
+12-09 20:30:23.399 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$LinearGradientManager
+12-09 20:30:23.400 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$FeGaussianBlurManager
+12-09 20:30:23.401 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.progressbar.ReactProgressBarViewManager
+12-09 20:30:23.402 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.scroll.ReactHorizontalScrollViewManager
+12-09 20:30:23.403 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.ReactTextViewManager
+12-09 20:30:23.404 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$FeColorMatrixManager
+12-09 20:30:23.404 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.scroll.ReactHorizontalScrollContainerViewManager
+12-09 20:30:23.405 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$ClipPathViewManager
+12-09 20:30:23.406 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$SymbolManager
+12-09 20:30:23.407 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$PatternManager
+12-09 20:30:23.408 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$FeBlendManager
+12-09 20:30:23.409 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.SvgViewManager
+12-09 20:30:23.410 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.switchview.ReactSwitchManager
+12-09 20:30:23.411 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$UseViewManager
+12-09 20:30:23.412 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$CircleViewManager
+12-09 20:30:23.413 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$TSpanViewManager
+12-09 20:30:23.414 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$FilterManager
+12-09 20:30:23.414 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$MarkerManager
+12-09 20:30:23.416 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.gesturehandler.react.RNGestureHandlerButtonViewManager
+12-09 20:30:23.417 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.modal.ReactModalHostManager
+12-09 20:30:23.418 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$ForeignObjectManager
+12-09 20:30:23.418 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$EllipseViewManager
+12-09 20:30:23.420 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$LineViewManager
+12-09 20:30:23.420 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$FeFloodManager
+12-09 20:30:23.421 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$GroupViewManager
+12-09 20:30:23.422 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$TextViewManager
+12-09 20:30:23.423 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$ImageViewManager
+12-09 20:30:23.424 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$FeCompositeManager
+12-09 20:30:23.424 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.image.ReactImageManager
+12-09 20:30:23.425 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$RadialGradientManager
+12-09 20:30:23.426 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$MaskManager
+12-09 20:30:23.427 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.unimplementedview.ReactUnimplementedViewManager
+12-09 20:30:23.428 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$RectViewManager
+12-09 20:30:23.429 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$TextPathViewManager
+12-09 20:30:23.430 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$FeOffsetManager
+12-09 20:30:23.431 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.horcrux.svg.RenderableViewManager$PathViewManager
+12-09 20:30:23.432 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.drawer.ReactDrawerLayoutManager
+12-09 20:30:23.433 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.swiperefresh.SwipeRefreshLayoutManager
+12-09 20:30:23.434 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.discord.view.ReactTextInputManagerOverride
+12-09 20:30:23.435 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.SelectableTextViewManager
+12-09 20:30:23.436 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.gesturehandler.react.RNGestureHandlerRootViewManager
+12-09 20:30:23.437 12729 12841 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.virtual.view.ReactVirtualViewManager
+12-09 20:30:23.438 12729 12841 W unknown:ReactNative: The ReactPackage called: `b` is returning null for getViewManagerNames(). This is violating the signature of the method. That method should be updated to return an empty collection.
+12-09 20:30:23.440 12729 12841 D CompatibilityChangeReporter: Compat change id reported: 289878283; UID 10195; state: ENABLED
+12-09 20:30:23.478 12729 12841 W f       : [WARNING] Bridgeless doesn't support CatalystInstance. Accessing an API that's not part of the new architecture is not encouraged usage.
+12-09 20:30:23.479 12729 12841 I libdiscore: Registering libdiscore JSI
+12-09 20:30:23.482 12729 12841 I libdiscore::flux_api: Pre-registered store: NoteStore (token: StoreToken(0))
+12-09 20:30:23.482 12729 12841 I libdiscore::flux_api: Pre-registered store: GuildStore (token: StoreToken(1))
+12-09 20:30:23.482 12729 12841 I libdiscore::flux_api: Pre-registered store: GuildRoleStore (token: StoreToken(2))
+12-09 20:30:23.482 12729 12841 I libdiscore::flux_api: Pre-registered store: RawGuildEmojiStore (token: StoreToken(3))
+12-09 20:30:23.482 12729 12841 I libdiscore::flux_api: Pre-registered store: GuildStickersStore (token: StoreToken(4))
+12-09 20:30:23.483 12729 12841 I TimerManager: SlowTimerMonitor: slow_execution_threshold=500ms, delayed_execution_threshold=5s
+12-09 20:30:23.552 12729 12841 I ReactNativeJS: Running "Discord"
+12-09 20:30:23.552   333 12876 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10195 0}
+12-09 20:30:23.553   333 12877 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-09 20:30:23.553   333 12877 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x727d21c517d0
+12-09 20:30:23.553   333 12877 I resolv  : doQuery: rcode=0, ancount=4, return value=150
+12-09 20:30:23.553   333 12878 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-09 20:30:23.553   333 12878 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x727d21c52e50
+12-09 20:30:23.554   333 12878 I resolv  : doQuery: rcode=0, ancount=4, return value=102
+12-09 20:30:23.554 12729 12875 D TrafficStats: tagSocket(182) with statsTag=0xffffffff, statsUid=-1
+12-09 20:30:23.565 12729 12841 I Debug   : MediaEngine debug logging disabled.
+12-09 20:30:23.604   514  1741 D ConnectivityService: requestNetwork for uid/pid:10195/12729 activeRequest: null callbackRequest: 189 [NetworkRequest [ REQUEST id=190, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10195 RequestorUid: 10195 RequestorPkg: com.endcord.next UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-09 20:30:23.606   514   769 D ConnectivityService: NetReassign [190 : null → 100] [c 0] [a 1] [i 1]
+12-09 20:30:23.606   514   762 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=190, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10195 RequestorUid: 10195 RequestorPkg: com.endcord.next UnderlyingNetworks: Null] ]
+12-09 20:30:23.606   514   762 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=190, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10195 RequestorUid: 10195 RequestorPkg: com.endcord.next UnderlyingNetworks: Null] ]
+12-09 20:30:23.607   514   762 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=190, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10195 RequestorUid: 10195 RequestorPkg: com.endcord.next UnderlyingNetworks: Null] ]
+12-09 20:30:23.607   514   762 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=190, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10195 RequestorUid: 10195 RequestorPkg: com.endcord.next UnderlyingNetworks: Null] ]
+12-09 20:30:23.625 12729 12879 I DiscordJNI: loading ClassMapRN
+12-09 20:30:23.626 12729 12879 I om.endcord.next: Thread[81,tid=12879,Native,Thread*=0x70dedca14ff0,peer=0x15e8b730,"AppSingleThread"] recursive attempt to load library "/data/app/~~vV4CtieSa04tUYiuepUVBQ==/com.endcord.next-3o_F1-AHWSxJP1NruloV2Q==/split_config.x86_64.apk!/lib/x86_64/libdiscord.so"
+12-09 20:30:23.629   514  3191 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-09 20:30:23.631   333 12889 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10195 0}
+12-09 20:30:23.631   333 12890 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-09 20:30:23.631   333 12890 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x727d81c4aa10
+12-09 20:30:23.631   333 12890 I resolv  : doQuery: rcode=0, ancount=0, return value=88
+12-09 20:30:23.632 12729 12879 I CameraManagerGlobal: Connecting to camera service
+12-09 20:30:23.632   333 12891 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-09 20:30:23.632   333 12891 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x727d21c53630
+12-09 20:30:23.632   333 12891 I resolv  : doQuery: rcode=0, ancount=5, return value=109
+12-09 20:30:23.634 12729 12883 D TrafficStats: tagSocket(186) with statsTag=0xffffffff, statsUid=-1
+12-09 20:30:23.649 12729 12879 I CameraEnumeratorProvider: Use Camera 2 API
+12-09 20:30:23.663 12729 12841 I discore : Multiplying 6 and 7
+12-09 20:30:23.679 12729 12841 W f       : [WARNING] Bridgeless doesn't support CatalystInstance. Accessing an API that's not part of the new architecture is not encouraged usage.
+12-09 20:30:23.724 12729 12879 I org.webrtc.Logging: EglBase14Impl: Using OpenGL ES version 2
+12-09 20:30:23.724 12729 12879 I org.webrtc.Logging: EglBase14Impl: Creating EGLContext, liveContexts=0
+12-09 20:30:23.731 12729 12879 I org.webrtc.Logging: EglBase14Impl: Created EGLContext, liveContexts=1
+12-09 20:30:23.748 12729 12879 I MediaEngine: Initializing async dispatcher for MediaEngine, 11 queued tasks
+12-09 20:30:23.749 12729 12933 I engine.cpp: [2026-12-09 20:30:23.749] [12933] (line 422): Created native engine, time: Wed Dec  9 20:30:23 2026 UTC, logDir: configured, logLevel: 2
+12-09 20:30:23.750 12729 12933 W input_volume_stats_reporter.cc: [2026-12-09 20:30:23.750] [12933] (line 98): Will not log any `WebRTC.Audio.Apm.AppliedInputVolume.*` histogram stats.
+12-09 20:30:23.750 12729 12879 I MediaEngine: MediaEngine: queued tasks  took 2 ms
+12-09 20:30:23.750 12729 12933 W input_volume_stats_reporter.cc: [2026-12-09 20:30:23.750] [12933] (line 98): Will not log any `WebRTC.Audio.Apm.RecommendedInputVolume.*` histogram stats.
+12-09 20:30:23.750 12729 12933 I audio_processing_impl.cc: [2026-12-09 20:30:23.750] [12933] (line 484): Injected APM submodules:
+12-09 20:30:23.750 12729 12933 I audio_processing_impl.cc: Echo control factory: 0
+12-09 20:30:23.750 12729 12933 I audio_processing_impl.cc: Echo detector: 0
+12-09 20:30:23.750 12729 12933 I audio_processing_impl.cc: Capture analyzer: 0
+12-09 20:30:23.750 12729 12933 I audio_processing_impl.cc: Capture post processor: 1
+12-09 20:30:23.750 12729 12933 I audio_processing_impl.cc: Render pre processor: 0
+12-09 20:30:23.750 12729 12933 I audio_processing_impl.cc: Neural residual echo estimator 0
+12-09 20:30:23.751 12729 12933 I audio_processing_impl.cc: [1/2] [2026-12-09 20:30:23.751] [12933] (line 499): AudioProcessing: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 32000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 0 }, echo_canceller: { enabled: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 0, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_wi
+12-09 20:30:23.751 12729 12933 I audio_processing_impl.cc: [2/2] ndow_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+12-09 20:30:23.751 12729 12933 I audio_processing_impl.cc: [1/2] [2026-12-09 20:30:23.751] [12933] (line 680): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 0, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5,
+12-09 20:30:23.751 12729 12933 I audio_processing_impl.cc: [2/2]  reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+12-09 20:30:23.752 12729 12933 I adm_factory_default.cpp: [2026-12-09 20:30:23.752] [12933] (line 111): Creating ADM on dedicated controls thread
+12-09 20:30:23.758 12729 12936 I org.webrtc.Logging: WebRtcAudioManagerExternal: Running emulator, overriding sample rate to 8 kHz.
+12-09 20:30:23.758 12729 12936 I org.webrtc.Logging: WebRtcAudioManagerExternal: Running emulator, overriding sample rate to 8 kHz.
+12-09 20:30:23.770 12729 12936 D CompatibilityChangeReporter: Compat change id reported: 263076149; UID 10195; state: ENABLED
+12-09 20:30:23.771 12729 12936 I org.webrtc.Logging: WebRtcAudioEffectsExternal: ctor@[name=AdmHelper - 12936, id=202]
+12-09 20:30:23.772 12729 12936 I org.webrtc.Logging: WebRtcAudioRecordExternal: ctor@[name=AdmHelper - 12936, id=202]
+12-09 20:30:23.772 12729 12936 I audio_record_jni.cc: [2026-12-09 20:30:23.772] [12936] (line 83): ctor
+12-09 20:30:23.772 12729 12936 I org.webrtc.Logging: WebRtcAudioTrackExternal: ctor@[name=AdmHelper - 12936, id=202]
+12-09 20:30:23.772 12729 12936 I audio_track_jni.cc: [2026-12-09 20:30:23.772] [12936] (line 58): ctor
+12-09 20:30:23.772 12729 12933 W input_volume_stats_reporter.cc: [2026-12-09 20:30:23.772] [12933] (line 98): Will not log any `WebRTC.Audio.Apm.AppliedInputVolume.*` histogram stats.
+12-09 20:30:23.772 12729 12933 W input_volume_stats_reporter.cc: [2026-12-09 20:30:23.772] [12933] (line 98): Will not log any `WebRTC.Audio.Apm.RecommendedInputVolume.*` histogram stats.
+12-09 20:30:23.772 12729 12933 I audio_processing_impl.cc: [2026-12-09 20:30:23.772] [12933] (line 484): Injected APM submodules:
+12-09 20:30:23.772 12729 12933 I audio_processing_impl.cc: Echo control factory: 0
+12-09 20:30:23.772 12729 12933 I audio_processing_impl.cc: Echo detector: 0
+12-09 20:30:23.772 12729 12933 I audio_processing_impl.cc: Capture analyzer: 0
+12-09 20:30:23.772 12729 12933 I audio_processing_impl.cc: Capture post processor: 0
+12-09 20:30:23.772 12729 12933 I audio_processing_impl.cc: Render pre processor: 0
+12-09 20:30:23.772 12729 12933 I audio_processing_impl.cc: Neural residual echo estimator 0
+12-09 20:30:23.772 12729 12933 I audio_processing_impl.cc: [1/2] [2026-12-09 20:30:23.772] [12933] (line 499): AudioProcessing: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 32000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 0 }, echo_canceller: { enabled: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 0, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_wi
+12-09 20:30:23.772 12729 12933 I audio_processing_impl.cc: [2/2] ndow_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+12-09 20:30:23.773 12729 12933 I audio_engine.cpp: [2026-12-09 20:30:23.773] [12933] (line 807): Creating audio engine: standard
+12-09 20:30:23.773 12729 12933 I audio_coding.cpp: [2026-12-09 20:30:23.773] [12933] (line 159): Using software Opus decoder
+12-09 20:30:23.773 12729 12933 I audio_coding.cpp: [2026-12-09 20:30:23.773] [12933] (line 176): Using software Opus encoder
+12-09 20:30:23.773 12729 12933 I audio_engine.cpp: [2026-12-09 20:30:23.773] [12933] (line 257): Setting audio input device: 'default'
+12-09 20:30:23.773 12729 12933 I audio_engine.cpp: [2026-12-09 20:30:23.773] [12933] (line 274): Setting audio output device: 'default'
+12-09 20:30:23.773 12729 12933 I audio_processing_impl.cc: [1/2] [2026-12-09 20:30:23.773] [12933] (line 680): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 0, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5,
+12-09 20:30:23.773 12729 12933 I audio_processing_impl.cc: [2/2]  reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+12-09 20:30:23.773 12729 12933 I transparent_mode.cc: [2026-12-09 20:30:23.773] [12933] (line 248): AEC3 Transparent Mode: Legacy
+12-09 20:30:23.773 12729 12933 I echo_canceller3.cc: [2026-12-09 20:30:23.773] [12933] (line 820): AEC3 created with sample rate: 16000 Hz, num render channels: 1, num capture channels: 1
+12-09 20:30:23.774 12729 12933 I transparent_mode.cc: [2026-12-09 20:30:23.774] [12933] (line 248): AEC3 Transparent Mode: Legacy
+12-09 20:30:23.774 12729 12933 I echo_canceller3.cc: [2026-12-09 20:30:23.774] [12933] (line 820): AEC3 created with sample rate: 16000 Hz, num render channels: 1, num capture channels: 1
+12-09 20:30:23.774 12729 12933 I audio_processing_impl.cc: [1/2] [2026-12-09 20:30:23.774] [12933] (line 680): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5,
+12-09 20:30:23.774 12729 12933 I audio_processing_impl.cc: [2/2]  reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 1, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+12-09 20:30:23.774 12729 12933 I clipping_predictor.cc: [2026-12-09 20:30:23.774] [12933] (line 367): [AGC2] Clipping prediction disabled.
+12-09 20:30:23.774 12729 12933 I agc_manager_direct.cc: [2026-12-09 20:30:23.774] [12933] (line 495): [agc] analog controller enabled: yes
+12-09 20:30:23.774 12729 12933 I agc_manager_direct.cc: [2026-12-09 20:30:23.774] [12933] (line 498): [agc] Min mic level: 12 (overridden: no)
+12-09 20:30:23.774 12729 12933 I transparent_mode.cc: [2026-12-09 20:30:23.774] [12933] (line 248): AEC3 Transparent Mode: Legacy
+12-09 20:30:23.774 12729 12933 I echo_canceller3.cc: [2026-12-09 20:30:23.774] [12933] (line 820): AEC3 created with sample rate: 16000 Hz, num render channels: 1, num capture channels: 1
+12-09 20:30:23.774 12729 12933 I captured_audio_processor.cpp: [2026-12-09 20:30:23.774] [12933] (line 248): SetNoiseCancellation: 0
+12-09 20:30:23.774 12729 12933 W noise_canceller.cpp: [2026-12-09 20:30:23.774] [12933] (line 102): Attempting to reset while uninitialized, state: 0
+12-09 20:30:23.774 12729 12933 I audio_processing_impl.cc: [1/2] [2026-12-09 20:30:23.774] [12933] (line 680): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, ref
+12-09 20:30:23.774 12729 12933 I audio_processing_impl.cc: [2/2] erence_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 1, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+12-09 20:30:23.775 12729 12933 I transparent_mode.cc: [2026-12-09 20:30:23.775] [12933] (line 248): AEC3 Transparent Mode: Legacy
+12-09 20:30:23.775 12729 12933 I echo_canceller3.cc: [2026-12-09 20:30:23.775] [12933] (line 820): AEC3 created with sample rate: 16000 Hz, num render channels: 1, num capture channels: 1
+12-09 20:30:23.775 12729 12933 I engine.cpp: [2026-12-09 20:30:23.775] [12933] (line 806): Setting audio input device id: 'default'
+12-09 20:30:23.775 12729 12933 I audio_engine.cpp: [2026-12-09 20:30:23.775] [12933] (line 257): Setting audio input device: 'default'
+12-09 20:30:23.775 12729 12933 I webrtc_adm_helper.cpp: [2026-12-09 20:30:23.775] [12933] (line 326): Deferring to work queue: EnsureRecordingStopped(1)
+12-09 20:30:23.775 12729 12933 I audio_engine.cpp: [2026-12-09 20:30:23.775] [12933] (line 274): Setting audio output device: 'default'
+12-09 20:30:23.775 12729 12933 I webrtc_adm_helper.cpp: [2026-12-09 20:30:23.775] [12933] (line 360): Deferring to work queue: EnsurePlayoutStopped(1)
+12-09 20:30:23.775 12729 12933 I engine_audio_transport.cpp: [2026-12-09 20:30:23.775] [12933] (line 895): EngineAudioTransport::SetSidechainCompression 1
+12-09 20:30:23.775 12729 12933 I engine.cpp: [2026-12-09 20:30:23.775] [12933] (line 806): Setting audio input device id: 'default'
+12-09 20:30:23.775 12729 12933 I audio_engine.cpp: [2026-12-09 20:30:23.775] [12933] (line 257): Setting audio input device: 'default'
+12-09 20:30:23.775 12729 12933 I webrtc_adm_helper.cpp: [2026-12-09 20:30:23.775] [12933] (line 326): Deferring to work queue: EnsureRecordingStopped(1)
+12-09 20:30:23.775 12729 12933 I audio_engine.cpp: [2026-12-09 20:30:23.775] [12933] (line 274): Setting audio output device: 'default'
+12-09 20:30:23.775 12729 12933 I webrtc_adm_helper.cpp: [2026-12-09 20:30:23.775] [12933] (line 360): Deferring to work queue: EnsurePlayoutStopped(1)
+12-09 20:30:23.777 12729 12936 I audio_device_buffer.cc: [2026-12-09 20:30:23.777] [12936] (line 74): AudioDeviceBuffer::ctor
+12-09 20:30:23.777 12729 12936 I audio_track_jni.cc: [2026-12-09 20:30:23.777] [12936] (line 231): AttachAudioBuffer
+12-09 20:30:23.777 12729 12936 I audio_track_jni.cc: [2026-12-09 20:30:23.777] [12936] (line 235): SetPlayoutSampleRate(8000)
+12-09 20:30:23.777 12729 12936 I audio_device_buffer.cc: [2026-12-09 20:30:23.777] [12936] (line 212): SetPlayoutSampleRate(8000)
+12-09 20:30:23.778 12729 12936 I audio_track_jni.cc: [2026-12-09 20:30:23.777] [12936] (line 238): SetPlayoutChannels(1)
+12-09 20:30:23.778 12729 12936 I audio_device_buffer.cc: [2026-12-09 20:30:23.778] [12936] (line 232): SetPlayoutChannels(1)
+12-09 20:30:23.778 12729 12936 I audio_record_jni.cc: [2026-12-09 20:30:23.778] [12936] (line 206): AttachAudioBuffer
+12-09 20:30:23.778 12729 12936 I audio_record_jni.cc: [2026-12-09 20:30:23.778] [12936] (line 210): SetRecordingSampleRate(8000)
+12-09 20:30:23.778 12729 12936 I audio_device_buffer.cc: [2026-12-09 20:30:23.778] [12936] (line 206): SetRecordingSampleRate(8000)
+12-09 20:30:23.778 12729 12936 I audio_record_jni.cc: [2026-12-09 20:30:23.778] [12936] (line 213): SetRecordingChannels(1)
+12-09 20:30:23.778 12729 12936 I audio_device_buffer.cc: [2026-12-09 20:30:23.778] [12936] (line 226): SetRecordingChannels(1)
+12-09 20:30:23.778 12729 12936 I audio_track_jni.cc: [2026-12-09 20:30:23.778] [12936] (line 75): Init
+12-09 20:30:23.778 12729 12936 I audio_record_jni.cc: [2026-12-09 20:30:23.778] [12936] (line 100): Init
+12-09 20:30:23.778 12729 12936 W audio_device_module.cc: [2026-12-09 20:30:23.778] [12936] (line 494): changing stereo recording not supported
+12-09 20:30:23.778 12729 12936 I webrtc_adm_helper.cpp: [2026-12-09 20:30:23.778] [12936] (line 332): Completed: EnsureRecordingStopped(1)
+12-09 20:30:23.778 12729 12936 W audio_device_module.cc: [2026-12-09 20:30:23.778] [12936] (line 494): changing stereo recording not supported
+12-09 20:30:23.778 12729 12936 I webrtc_adm_helper.cpp: [2026-12-09 20:30:23.778] [12936] (line 366): Completed: EnsurePlayoutStopped(1)
+12-09 20:30:23.778 12729 12936 I webrtc_adm_helper.cpp: [2026-12-09 20:30:23.778] [12936] (line 332): Completed: EnsureRecordingStopped(1)
+12-09 20:30:23.778 12729 12936 W audio_device_module.cc: [2026-12-09 20:30:23.778] [12936] (line 494): changing stereo recording not supported
+12-09 20:30:23.778 12729 12936 I webrtc_adm_helper.cpp: [2026-12-09 20:30:23.778] [12936] (line 366): Completed: EnsurePlayoutStopped(1)
+12-09 20:30:23.783 12729 12841 W ReactNativeJS: Requested message 2F5EsD does not have a value in the requested locale en-US nor the default locale en-US
+12-09 20:30:23.783 12729 12841 W ReactNativeJS: Requested message PA8TUT does not have a value in the requested locale en-US nor the default locale en-US
+12-09 20:30:23.783 12729 12841 W ReactNativeJS: Requested message 0uDEd6 does not have a value in the requested locale en-US nor the default locale en-US
+12-09 20:30:23.784 12729 12841 W ReactNativeJS: Requested message y2oJvM does not have a value in the requested locale en-US nor the default locale en-US
+12-09 20:30:23.793 12729 12842 I SentryBreadcrumb: Completed initNotificationGroupsAndChannels
+12-09 20:30:23.795 12729 12842 V Discord : [libdiscord_version]: 90.0.42-dave-pairwise-fingerprint
+12-09 20:30:23.797 12729 12841 W ReactNativeJS: Requested message 2F5EsD does not have a value in the requested locale en-US nor the default locale en-US
+12-09 20:30:23.797 12729 12841 W ReactNativeJS: Requested message PA8TUT does not have a value in the requested locale en-US nor the default locale en-US
+12-09 20:30:23.797 12729 12841 W ReactNativeJS: Requested message 0uDEd6 does not have a value in the requested locale en-US nor the default locale en-US
+12-09 20:30:23.797 12729 12841 W ReactNativeJS: Requested message y2oJvM does not have a value in the requested locale en-US nor the default locale en-US
+12-09 20:30:23.801 12729 12933 I engine.cpp: [2026-12-09 20:30:23.801] [12933] (line 806): Setting audio input device id: 'default'
+12-09 20:30:23.801 12729 12933 I audio_engine.cpp: [2026-12-09 20:30:23.801] [12933] (line 257): Setting audio input device: 'default'
+12-09 20:30:23.801 12729 12933 I webrtc_adm_helper.cpp: [2026-12-09 20:30:23.801] [12933] (line 326): Deferring to work queue: EnsureRecordingStopped(1)
+12-09 20:30:23.801 12729 12936 I webrtc_adm_helper.cpp: [2026-12-09 20:30:23.801] [12936] (line 332): Completed: EnsureRecordingStopped(1)
+12-09 20:30:23.801 12729 12936 W audio_device_module.cc: [2026-12-09 20:30:23.801] [12936] (line 494): changing stereo recording not supported
+12-09 20:30:23.801 12729 12933 I audio_engine.cpp: [2026-12-09 20:30:23.801] [12933] (line 274): Setting audio output device: 'default'
+12-09 20:30:23.802 12729 12933 I webrtc_adm_helper.cpp: [2026-12-09 20:30:23.802] [12933] (line 360): Deferring to work queue: EnsurePlayoutStopped(1)
+12-09 20:30:23.802 12729 12936 I webrtc_adm_helper.cpp: [2026-12-09 20:30:23.802] [12936] (line 366): Completed: EnsurePlayoutStopped(1)
+12-09 20:30:24.010     0     0 I logd    : logdr: UID=10195 GID=10195 PID=12941 b tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-09 20:30:23.835 12729 12841 W ReactNativeJS: Timing native module is not available, can't set timers.
+12-09 20:30:23.906 12729 12841 I NitroModules: Loading NitroModules C++ library...
+12-09 20:30:23.906 12729 12841 I NitroModules: Successfully loaded NitroModules C++ library!
+12-09 20:30:24.048 12729 12841 W ReactNativeJS: InteractionManager has been deprecated and will be removed in a future release. Please refactor long tasks into smaller ones, and  use 'requestIdleCallback' instead.
+12-09 20:30:24.254     0     0 I logd    : logdr: UID=2000 GID=2000 PID=12946 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
