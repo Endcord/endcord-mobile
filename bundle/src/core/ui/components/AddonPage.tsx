@@ -13,7 +13,7 @@ import { ErrorBoundary, Search } from "@ui/components";
 import { isNotNil } from "es-toolkit";
 import fuzzysort from "fuzzysort";
 import { ComponentType, ReactNode, useCallback, useEffect, useMemo, useRef } from "react";
-import { Image, ScrollView, View } from "react-native";
+import { Image, Keyboard, Platform, ScrollView, TextInput as NativeTextInput, View } from "react-native";
 
 const { showSimpleActionSheet, hideActionSheet } = lazyDestructure(() => findByProps("showSimpleActionSheet"));
 
@@ -54,11 +54,20 @@ export function InputAlert(props: { label: string, fetchFn: (url: string) => Pro
     const [isFetching, setIsFetching] = React.useState(false);
     const input = useRef<any>(null);
 
-    // autoFocus alone can run before Android has the dialog's window up, and the keyboard then doesn't come: the field is
-    // focused once more when the dialog is shown
+    // autoFocus focuses the field before Android has the dialog's window up, and Android then leaves the keyboard down
+    // though the field looks focused. Once the dialog is up, the focused field (Discord's TextInput doesn't hand its ref
+    // on) is let go and focused again, which brings the keyboard up; once more a bit later if it still isn't. iOS shows it.
     useEffect(() => {
-        const timer = setTimeout(() => input.current?.focus?.(), 350);
-        return () => clearTimeout(timer);
+        if (Platform.OS !== "android") return;
+        const bringKeyboardUp = () => {
+            if (Keyboard.isVisible?.()) return;
+            const field = NativeTextInput.State?.currentlyFocusedInput?.() ?? input.current;
+            if (!field) return;
+            field.blur?.();
+            setTimeout(() => field.focus?.(), 50);
+        };
+        const timers = [setTimeout(bringKeyboardUp, 400), setTimeout(bringKeyboardUp, 1200)];
+        return () => timers.forEach(clearTimeout);
     }, []);
 
     function onConfirmWrapper() {
