@@ -22,6 +22,8 @@ adb shell settings put global window_animation_scale 0
 adb shell settings put global transition_animation_scale 0
 adb shell settings put global animator_duration_scale 0
 adb shell getprop ro.build.version.release > results/android-version.txt
+# The on-screen keyboard even if the emulator says it has a hardware one, for the search fields' keyboard check
+adb shell settings put secure show_ime_with_hard_keyboard 1
 # Room for the whole self-test, which Discord's own logging would otherwise push out
 adb logcat -G 16M
 
@@ -52,6 +54,17 @@ launch_endcord() {
             case " $taken " in *" $shot "*) ;; *)
                 python3 "$SCRIPTS/ui.py" shot "$name-page-$shot"
                 taken="$taken $shot"
+            ;; esac
+        done
+        # Each "keyboard" line: tap the page's search field and see the keyboard come up
+        for page in $(grep -o '"kind":"keyboard","data":{"name":"[a-z-]*"' <<<"$log" | sed 's/.*"name":"//; s/"$//'); do
+            case " $taken " in *" keyboard-$page "*) ;; *)
+                taken="$taken keyboard-$page"
+                result=$(python3 "$SCRIPTS/ui.py" keyboard "$name-keyboard-$page" | tail -n 1)
+                case "$result" in
+                    shown) pass "$name: the keyboard opens on the $page page's search" ;;
+                    *) fail "$name: no keyboard on the $page page's search ($result)" ;;
+                esac
             ;; esac
         done
         if grep -q '"kind":"done"' <<<"$log"; then break; fi

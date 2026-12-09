@@ -657,6 +657,31 @@ async function screens() {
         }
     } finally {
         settings.language = previous;
+        // The search field of each list page: the workflow taps it and checks that Android brings the keyboard up
+        const { Keyboard } = require("react-native");
+        for (const [name, title, render] of [
+            ["plugins", () => Strings.PLUGINS, require("@core/ui/settings/pages/Plugins").default],
+            ["themes", () => Strings.THEMES, require("@core/ui/settings/pages/Themes").default],
+            ["fonts", () => Strings.FONTS, require("@core/ui/settings/pages/Fonts").default],
+        ] as Array<[string, () => string, any]>) {
+            const events: string[] = [];
+            const subscriptions = ["keyboardDidShow", "keyboardDidHide"].map(event =>
+                Keyboard.addListener(event, () => events.push(event)));
+            try {
+                showTestScreen({ title: title(), render });
+                await wait(5000);
+                report("keyboard", { name });
+                // The tap, the keyboard and a screenshot
+                await wait(12000);
+                report("keyboard-events", { name, events, visible: Keyboard.isVisible?.() });
+            } catch (e) {
+                report("screen-error", { name: `keyboard-${name}`, error: String(e) });
+            } finally {
+                subscriptions.forEach(s => s.remove());
+                Keyboard.dismiss();
+                await wait(1000);
+            }
+        }
         // Discord's own pickers, as CustomProfile opens them, with the overlay of the pages out of their way
         showTestScreen(null);
         await wait(1000);
