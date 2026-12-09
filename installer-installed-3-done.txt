@@ -1,0 +1,22 @@
+Installed successfully
+Open it to start using Endcord.
+Successful
+Download APKs
+4.19s
+Expand
+Successful
+Patching
+25.12s
+Expand
+Successful
+Installing
+10.23s
+Collapse
+Successful
+Installing APKs
+10.23s
+Launch
+Share logs
+Clear cache
+Go back
+Installer
