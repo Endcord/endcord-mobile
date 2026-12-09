@@ -48,6 +48,7 @@ def nodes():
                 "text": n.get("text", ""),
                 "desc": n.get("content-desc", ""),
                 "id": n.get("resource-id", ""),
+                "class": n.get("class", ""),
                 "clickable": n.get("clickable") == "true",
                 "enabled": n.get("enabled") == "true",
                 "x": (x1 + x2) // 2,
@@ -101,6 +102,26 @@ def tap_text(pattern, timeout=60, scroll=False):
     log(f"tap '{n['text'] or n['desc']}'")
     tap(n)
     return True
+
+
+def tap_input(timeout=20):
+    """Taps the first text field on screen, as a user does to type in it."""
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        n = next((n for n in nodes() if n["class"] == "android.widget.EditText"), None)
+        if n:
+            log(f"tap the text field '{n['text'] or n['desc']}'")
+            tap(n)
+            return True
+        time.sleep(1)
+    log(f"no text field; on screen: {screen_text()[:40]}")
+    return False
+
+
+def keyboard_shown():
+    """Whether Android shows the keyboard now."""
+    out = adb("shell", "dumpsys", "input_method", check=False).decode(errors="replace")
+    return bool(re.search(r"mInputShown=true|isInputViewShown=true", out))
 
 
 def screenshot(name):
@@ -180,5 +201,12 @@ if __name__ == "__main__":
         screenshot(sys.argv[2])
     elif cmd == "tap":
         sys.exit(0 if tap_text(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 30) else 1)
+    elif cmd == "keyboard":
+        # Taps the page's text field and says whether the keyboard came up
+        tapped = tap_input()
+        time.sleep(3)
+        shown = tapped and keyboard_shown()
+        screenshot(sys.argv[2])
+        print("shown" if shown else ("not-shown" if tapped else "no-field"))
     elif cmd == "dismiss":
         dismiss_dialogs()
