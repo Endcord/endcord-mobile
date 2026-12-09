@@ -1,0 +1,22 @@
+Security
+What Endcord checked about the code that runs in Discord. Nothing shows as fine here without a check behind it.
+Updates
+Endcord's code, This loader doesn't report what it checked
+Endcord's code
+This loader doesn't report what it checked
+If something breaks
+Safe mode, Off. It turns on by itself after three starts in a row that don't open, Copies of your settings, Last one kept December 9, 2026 at 6:40 PM. Go back to one from the General page
+Safe mode
+Off. It turns on by itself after three starts in a row that don't open
+Copies of your settings
+Last one kept December 9, 2026 at 6:40 PM. Go back to one from the General page
+Plugins
+Community plugins, None installed. Endcord's own plugins come with the app
+Community plugins
+None installed. Endcord's own plugins come with the app
+WELCOME TO DISCORD
+Hang out, play games, or just talk. Tap below to get started!
+Register
+Register
+Log In
+Log In
