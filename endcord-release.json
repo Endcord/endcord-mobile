@@ -1,0 +1,37 @@
+{
+    "format": 1,
+    "sequence": 1796848613,
+    "commit": "d9d5c45160010f18d0c0b65d10db3c2465f5dd66",
+    "files": {
+        "endcord-classic-installer.apk": {
+            "size": 8353933,
+            "sha256": "85e9e064298024b683c8259cdaee585cfdf1ae2366b208e0e503b6dfae11cc19",
+            "url": "https://raw.githubusercontent.com/Endcord/endcord-mobile/330802f1b7a5994739a42d5538c59ea2b11b748d/endcord-classic-installer.apk"
+        },
+        "endcord-installer.apk": {
+            "size": 19661677,
+            "sha256": "8ad3b7d38b39426486276898e5686aa6ee67e90fb0b0cc4e8a38e893b64c9e36",
+            "url": "https://raw.githubusercontent.com/Endcord/endcord-mobile/330802f1b7a5994739a42d5538c59ea2b11b748d/endcord-installer.apk"
+        },
+        "endcord-xposed.apk": {
+            "size": 5481748,
+            "sha256": "4f80dc9342ef5046487bc0351c60f4327d448186b3f0d2a425207f0eded94780",
+            "url": "https://raw.githubusercontent.com/Endcord/endcord-mobile/330802f1b7a5994739a42d5538c59ea2b11b748d/endcord-xposed.apk"
+        },
+        "endcord.min.js": {
+            "size": 1824958,
+            "sha256": "69949495a45d1da4c0dafa1f3c96e38d2fc9d7f98117715623117c653358d155",
+            "url": "https://raw.githubusercontent.com/Endcord/endcord-mobile/330802f1b7a5994739a42d5538c59ea2b11b748d/endcord.min.js"
+        },
+        "endcord.v98.hbc": {
+            "size": 3655499,
+            "sha256": "474950647dea5953702846aebacda24c009425edf2973ab0b753015a8051b317",
+            "url": "https://raw.githubusercontent.com/Endcord/endcord-mobile/330802f1b7a5994739a42d5538c59ea2b11b748d/endcord.v98.hbc"
+        },
+        "endcord.v99.hbc": {
+            "size": 3624702,
+            "sha256": "513a0da0c0990ea68e2b2c48d7a26db41ce235a24434123c74f69b5be01273ba",
+            "url": "https://raw.githubusercontent.com/Endcord/endcord-mobile/330802f1b7a5994739a42d5538c59ea2b11b748d/endcord.v99.hbc"
+        }
+    }
+}
