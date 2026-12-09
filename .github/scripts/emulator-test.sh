@@ -61,8 +61,11 @@ launch_endcord() {
             case " $taken " in *" keyboard-$page "*) ;; *)
                 taken="$taken keyboard-$page"
                 result=$(python3 "$SCRIPTS/ui.py" keyboard "$name-keyboard-$page" | tail -n 1)
-                case "$result" in
-                    shown*) pass "$name: the keyboard opens on $page's text field $result" ;;
+                case "$page:$result" in
+                    # A dialog that asks for a link focuses its field itself: the keyboard has to be up before any tap
+                    *-install:shown*"up before"*) pass "$name: the keyboard comes up by itself in $page's dialog" ;;
+                    *-install:*) fail "$name: no keyboard by itself in $page's dialog ($result)" ;;
+                    *:shown*) pass "$name: the keyboard opens on $page's text field $result" ;;
                     *) fail "$name: no keyboard on $page's text field ($result)" ;;
                 esac
             ;; esac

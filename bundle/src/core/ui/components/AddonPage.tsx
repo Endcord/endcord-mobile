@@ -12,7 +12,7 @@ import { AlertActionButton, AlertModal, Button, FlashList, FloatingActionButton,
 import { ErrorBoundary, Search } from "@ui/components";
 import { isNotNil } from "es-toolkit";
 import fuzzysort from "fuzzysort";
-import { ComponentType, ReactNode, useCallback, useEffect, useMemo } from "react";
+import { ComponentType, ReactNode, useCallback, useEffect, useMemo, useRef } from "react";
 import { Image, ScrollView, View } from "react-native";
 
 const { showSimpleActionSheet, hideActionSheet } = lazyDestructure(() => findByProps("showSimpleActionSheet"));
@@ -52,6 +52,14 @@ export function InputAlert(props: { label: string, fetchFn: (url: string) => Pro
     const [value, setValue] = React.useState("");
     const [error, setError] = React.useState("");
     const [isFetching, setIsFetching] = React.useState(false);
+    const input = useRef<any>(null);
+
+    // autoFocus alone can run before Android has the dialog's window up, and the keyboard then doesn't come: the field is
+    // focused once more when the dialog is shown
+    useEffect(() => {
+        const timer = setTimeout(() => input.current?.focus?.(), 350);
+        return () => clearTimeout(timer);
+    }, []);
 
     function onConfirmWrapper() {
         setIsFetching(true);
@@ -68,6 +76,7 @@ export function InputAlert(props: { label: string, fetchFn: (url: string) => Pro
         extraContent={
             <Stack style={{ marginTop: -12 }}>
                 <TextInput
+                    ref={input}
                     autoFocus={true}
                     isClearable={true}
                     value={value}

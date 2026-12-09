@@ -680,7 +680,8 @@ async function screens() {
             ["fonts", page(() => Strings.FONTS, require("@core/ui/settings/pages/Fonts").default), () => { }],
             // The + button's dialog, which brings the keyboard up by itself
             ["themes-install", () => {
-                page(() => Strings.THEMES, require("@core/ui/settings/pages/Themes").default)();
+                // Not under the test screen, which is drawn over Discord's alerts
+                showTestScreen(null);
                 const { InputAlert } = require("@core/ui/components/AddonPage");
                 openAlert("AddonInputAlert", createElement(InputAlert, { label: Strings.INSTALL_THEME, fetchFn: async () => { } }));
             }, () => dismissAlert("AddonInputAlert")],
