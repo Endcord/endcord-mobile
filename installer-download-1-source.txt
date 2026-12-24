@@ -1,0 +1,22 @@
+Which Endcord?
+Endcord Classic
+Endcord
+On the current Discord app, with 300+ Endcord plugins
+Endcord
+Latest: 359.24 - Stable
+Install
+plaiboiewlle
+plaiboiewlle
+•
+7115d86
+12/9/26
+Install dialogs: raise the keyboard by focusing the field again
+plaiboiewlle
+plaiboiewlle
+•
+ad9bffb
+12/9/26
+Loader: report every dropped dependency of a dropped plugin
+Endcord Installer
+Reload
+Open about
