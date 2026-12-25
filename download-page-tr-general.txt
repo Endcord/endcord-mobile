@@ -1,0 +1,34 @@
+plugins
+Ara
+13
+0
+Toplam Eklenti
+Etkin Eklentiler
+Tümünü Göster
+Tümünü Göster
+Etkin Olanları Göster
+Etkin Olanları Göster
+Devre Dışı Olanları Göster
+Devre Dışı Olanları Göster
+Görünüm
+Görünüm
+Sohbet
+Sohbet
+Özelleştirme
+Özelleştirme
+Emojiler
+Emojiler
+CustomProfile
+POPÜLER
+rootpoi tarafından
+Discord profilinizi görsel olarak özelleştirin (kullanıcı adı, profil fotoğrafı, afiş, rozetler, hakkında...) — kalıcıdır, yalnızca size görünür.
+MessageLogger
+POPÜLER
+rootpoi tarafından
+Silinen mesajları sohbette tutar ve düzenlenen mesajların önceki hâllerini gösterir.
+WELCOME TO DISCORD
+Hang out, play games, or just talk. Tap below to get started!
+Register
+Register
+Log In
+Log In
