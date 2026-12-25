@@ -1,0 +1,32 @@
+Custom Profile
+No saved presets
++ Save preset
++ Save preset
+Username
+my_username_00
+Display name
+My Name
+PROFILE PICTURE
+Image URL...
+Choose a file
+Choose a file
+Nitro
+Simulate Nitro, Enables gradient profile color
+Simulate Nitro
+Enables gradient profile color
+BANNER
+Image URL...
+Cancel
+Cancel
+Reset
+Reset
+Repair
+Repair
+Save
+Save
+WELCOME TO DISCORD
+Hang out, play games, or just talk. Tap below to get started!
+Register
+Register
+Log In
+Log In
