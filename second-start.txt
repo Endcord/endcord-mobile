@@ -1,0 +1,15 @@
+2026-12-25 01:20:00.305999+0000 Discord[58221:153375] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 01:20:14.615147+0000 Discord[58221:154925] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 01:20:14.615994+0000 Discord[58221:154925] [Endcord] Initializing theme (5 semantic colors, 0 raw colors)
+2026-12-25 01:20:14.654904+0000 Discord[58221:154925] [Endcord] Processing 0 raw color methods
+2026-12-25 01:20:14.662557+0000 Discord[58221:154925] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 01:20:14.663869+0000 Discord[58221:154925] [Endcord] Discord's bundle has bytecode version 98
+2026-12-25 01:20:14.667964+0000 Discord[58221:153746] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 01:20:14.689596+0000 Discord[58221:153746] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 01:20:14.867492+0000 Discord[58221:153746] [Endcord] The bundle at http://127.0.0.1:4040/endcord.v98.hbc hasn't changed
+2026-12-25 01:20:30.354202+0000 Discord[58221:153375] [Endcord] SmoothType: caret on, 0 message boxes seen
+2026-12-25 01:20:30.354316+0000 Discord[58221:153375] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-25 01:20:30.722734+0000 Discord[58221:153375] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-25 01:20:30.722793+0000 Discord[58221:153375] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-25 01:20:32.263278+0000 Discord[58221:153375] [Endcord] SmoothType: caret on, 0 message boxes seen
+2026-12-25 01:20:52.351942+0000 Discord[58221:153375] [Endcord] SmoothType: caret off, 0 message boxes seen
