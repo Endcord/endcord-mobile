@@ -1,0 +1,22 @@
+Successful
+Download APKs
+0.79s
+Expand
+Ongoing
+Patching
+Collapse
+Successful
+Changing app icon
+0.75s
+Successful
+Patching app manifests
+0.20s
+Queued
+Signing APKs
+Queued
+Injecting Endcord
+Queued
+Installing
+Expand
+Go back
+Installer
