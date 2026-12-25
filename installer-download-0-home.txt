@@ -1,0 +1,17 @@
+Which Endcord?
+Endcord
+On the current Discord app, with 300+ Endcord plugins
+Endcord Classic
+On Aliucord's older Discord app, with 230+ Endcord plugins and Aliucord's plugins
+Endcord
+Latest: 359.24 - Stable
+Install
+plaiboiewlle
+plaiboiewlle
+•
+7115d86
+12/9/26
+Install dialogs: raise the keyboard by focusing the field again
+Endcord Installer
+Reload
+Open about
