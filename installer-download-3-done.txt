@@ -1,0 +1,20 @@
+Successful
+Download APKs
+151.04s
+Expand
+Successful
+Patching
+34.92s
+Expand
+Successful
+Installing
+1.47s
+Collapse
+Successful
+Installing APKs
+1.47s
+Launch
+Share logs
+Clear cache
+Go back
+Installer
