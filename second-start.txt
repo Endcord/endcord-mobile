@@ -1,0 +1,17 @@
+2026-12-25 00:55:09.748673+0000 Discord[49082:132122] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 00:58:14.347171+0000 Discord[49082:156285] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 00:58:14.348621+0000 Discord[49082:156285] [Endcord] Initializing theme (5 semantic colors, 0 raw colors)
+2026-12-25 00:58:14.407128+0000 Discord[49082:156285] [Endcord] Processing 0 raw color methods
+2026-12-25 00:58:14.414484+0000 Discord[49082:156285] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 00:58:14.416393+0000 Discord[49082:156285] [Endcord] Discord's bundle has bytecode version 98
+2026-12-25 00:58:14.420288+0000 Discord[49082:155614] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 00:58:14.421277+0000 Discord[49082:155614] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 00:58:14.658489+0000 Discord[49082:155614] [Endcord] The bundle at http://127.0.0.1:4040/endcord.v98.hbc hasn't changed
+2026-12-25 00:58:30.354837+0000 Discord[49082:132122] [Endcord] SmoothType: caret on, 0 message boxes seen
+2026-12-25 00:58:30.355168+0000 Discord[49082:132122] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-25 00:58:30.680193+0000 Discord[49082:132122] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-25 00:58:30.680422+0000 Discord[49082:132122] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-25 00:58:32.224311+0000 Discord[49082:132122] [Endcord] SmoothType: caret on, 0 message boxes seen
+2026-12-25 00:58:32.279170+0000 Discord[49082:156285] [Endcord JS] '[Endcord] NotificationVolume failed to start', [Error: Discord's sound player can't be changed on this device]
+2026-12-25 00:58:32.279631+0000 Discord[49082:156285] [javascript] '[Endcord] NotificationVolume failed to start', [Error: Discord's sound player can't be changed on this device]
+2026-12-25 00:58:52.344353+0000 Discord[49082:132122] [Endcord] SmoothType: caret off, 0 message boxes seen
