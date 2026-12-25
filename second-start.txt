@@ -1,0 +1,17 @@
+2026-12-25 00:25:35.338405+0000 Discord[56794:148953] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 00:27:39.803717+0000 Discord[56794:165723] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 00:27:39.805473+0000 Discord[56794:165723] [Endcord] Initializing theme (5 semantic colors, 0 raw colors)
+2026-12-25 00:27:39.848345+0000 Discord[56794:165723] [Endcord] Processing 0 raw color methods
+2026-12-25 00:27:39.860007+0000 Discord[56794:165723] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 00:27:39.866081+0000 Discord[56794:165723] [Endcord] Discord's bundle has bytecode version 98
+2026-12-25 00:27:39.866592+0000 Discord[56794:165723] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 00:27:39.875699+0000 Discord[56794:164307] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 00:27:39.881986+0000 Discord[56794:164307] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 00:27:39.936240+0000 Discord[56794:164307] [Endcord] Loader config loaded - Custom URL disabled: http://localhost:4040/revenge.js
+2026-12-25 00:27:40.192951+0000 Discord[56794:164307] [Endcord] The saved bundle is the latest release
+2026-12-25 00:27:55.541806+0000 Discord[56794:148953] [Endcord] SmoothType: caret on, 0 message boxes seen
+2026-12-25 00:27:55.541918+0000 Discord[56794:148953] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-25 00:27:55.915559+0000 Discord[56794:148953] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-25 00:27:55.915647+0000 Discord[56794:148953] [Endcord] SmoothType: caret off, 0 message boxes seen
+2026-12-25 00:27:58.135766+0000 Discord[56794:148953] [Endcord] SmoothType: caret on, 0 message boxes seen
+2026-12-25 00:28:18.216326+0000 Discord[56794:148953] [Endcord] SmoothType: caret off, 0 message boxes seen
