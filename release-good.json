@@ -1,0 +1,22 @@
+{
+    "format": 1,
+    "sequence": 1798155711,
+    "commit": "6a1c5261971aa64165750952f7a9c4c25700b9d8",
+    "files": {
+        "endcord.min.js": {
+            "size": 1246303,
+            "sha256": "723880a7cd342bc17a0b4ae0d50311c9ec833d16a49003cce7a16ee192275188",
+            "url": "http://10.0.2.2:4040/pinned/endcord.min.js"
+        },
+        "endcord.v98.hbc": {
+            "size": 2521029,
+            "sha256": "e19f1f11f7ad49e378f55d0b30593d82203c6b0170901a880d58a1bdb916a531",
+            "url": "http://10.0.2.2:4040/pinned/endcord.v98.hbc"
+        },
+        "endcord.v99.hbc": {
+            "size": 2498678,
+            "sha256": "dcc9a943d4c807403c39ee83669b3a88b8b531eebf724fa3007663d59a35e870",
+            "url": "http://10.0.2.2:4040/pinned/endcord.v99.hbc"
+        }
+    }
+}
