@@ -1,0 +1,13 @@
+Which Endcord?
+Endcord
+On the current Discord app, with 300+ Endcord plugins
+Endcord Classic
+On Aliucord's older Discord app, with 230+ Endcord plugins and Aliucord's plugins
+Endcord
+Latest: 359.24 - Stable
+Install
+Failed to load commits
+Retry
+Endcord Installer
+Reload
+Open about
