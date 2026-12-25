@@ -1,0 +1,27 @@
+{
+    "format": 1,
+    "sequence": 1798158630,
+    "commit": "dbffc667e7e3b93d14403a68ee7911fd1eb94682",
+    "files": {
+        "endcord-xposed.apk": {
+            "size": 7045110,
+            "sha256": "4a287987c305365cfa05d5171e0657a24dbde371c706a92727c002bf2fb3a600",
+            "url": "http://10.0.2.2:4040/pinned/endcord-xposed.apk"
+        },
+        "endcord.min.js": {
+            "size": 1845244,
+            "sha256": "a4e83a1c8d3aabd81862939c0ce10926ad7c42f67adfd808e79262af134a4518",
+            "url": "http://10.0.2.2:4040/pinned/endcord.min.js"
+        },
+        "endcord.v98.hbc": {
+            "size": 3711829,
+            "sha256": "7a16cb31221416a74fab643dba8066e90b35d96a0dc2ac7024b4c5d38bbdbcd4",
+            "url": "http://10.0.2.2:4040/pinned/endcord.v98.hbc"
+        },
+        "endcord.v99.hbc": {
+            "size": 3680496,
+            "sha256": "fe1c4e52d93b1d341a5e6b8be72f49b6137a914aafdf246606eb383a210b33aa",
+            "url": "http://10.0.2.2:4040/pinned/endcord.v99.hbc"
+        }
+    }
+}
